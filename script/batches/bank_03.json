@@ -1,0 +1,376 @@
+{
+  "bank": "03",
+  "format": "en: printable ASCII; [BR] = line break (C2). A trailing [BR] is optional (the builder always ends the string with C2 FB <return>). status: todo|draft|done.",
+  "count": 41,
+  "entries": [
+    {
+      "id": 0,
+      "bank": "03",
+      "start": "0x00C78D",
+      "end": "0x00C7A5",
+      "byte_length": 25,
+      "en": "There's a print in here.",
+      "status": "done"
+    },
+    {
+      "id": 1,
+      "bank": "03",
+      "start": "0x00C7AD",
+      "end": "0x00C7B1",
+      "byte_length": 5,
+      "en": "Hm?",
+      "status": "done"
+    },
+    {
+      "id": 2,
+      "bank": "03",
+      "start": "0x00C7B4",
+      "end": "0x00C7DB",
+      "byte_length": 40,
+      "en": "It's a snack.[BR]Oh, this is pretty tasty.",
+      "status": "done"
+    },
+    {
+      "id": 3,
+      "bank": "03",
+      "start": "0x00C7EF",
+      "end": "0x00C801",
+      "byte_length": 19,
+      "en": "Nice town, ain't it.",
+      "status": "done"
+    },
+    {
+      "id": 4,
+      "bank": "03",
+      "start": "0x00C811",
+      "end": "0x00C840",
+      "byte_length": 48,
+      "en": "This area sure has that real[BR]girly feel to it.",
+      "status": "done"
+    },
+    {
+      "id": 5,
+      "bank": "03",
+      "start": "0x00C858",
+      "end": "0x00C87B",
+      "byte_length": 36,
+      "en": "If I open this, Sakura'll get[BR]mad.",
+      "status": "done"
+    },
+    {
+      "id": 6,
+      "bank": "03",
+      "start": "0x00C886",
+      "end": "0x00C8A4",
+      "byte_length": 31,
+      "en": "Kids these days, I just don't[BR]get 'em.",
+      "status": "done"
+    },
+    {
+      "id": 7,
+      "bank": "03",
+      "start": "0x00C8BE",
+      "end": "0x00C8D6",
+      "byte_length": 25,
+      "en": "What a fluffy cushion.",
+      "status": "done"
+    },
+    {
+      "id": 8,
+      "bank": "03",
+      "start": "0x00C8E4",
+      "end": "0x00C902",
+      "byte_length": 31,
+      "en": "I'd sure like one of these,[BR]too.",
+      "status": "done"
+    },
+    {
+      "id": 9,
+      "bank": "03",
+      "start": "0x00C972",
+      "end": "0x00C990",
+      "byte_length": 31,
+      "en": "Being outside really does feel[BR]great.",
+      "status": "done"
+    },
+    {
+      "id": 10,
+      "bank": "03",
+      "start": "0x00C998",
+      "end": "0x00C9BD",
+      "byte_length": 38,
+      "en": "You're always stuck inside the[BR]house, Kero-chan.",
+      "status": "done"
+    },
+    {
+      "id": 11,
+      "bank": "03",
+      "start": "0x00C9C1",
+      "end": "0x00C9E2",
+      "byte_length": 34,
+      "en": "So what's up with your big[BR]brother today?",
+      "status": "done"
+    },
+    {
+      "id": 12,
+      "bank": "03",
+      "start": "0x00C9E8",
+      "end": "0x00CA1F",
+      "byte_length": 56,
+      "en": "Big Brother left early for[BR]morning club practice.",
+      "status": "done"
+    },
+    {
+      "id": 13,
+      "bank": "03",
+      "start": "0x00CA23",
+      "end": "0x00CA29",
+      "byte_length": 7,
+      "en": "Hmm.",
+      "status": "done"
+    },
+    {
+      "id": 14,
+      "bank": "03",
+      "start": "0x00CA40",
+      "end": "0x00CA60",
+      "byte_length": 33,
+      "en": "Sakura: \"Tomoyo-chan, did[BR]you wait long?\"",
+      "status": "done"
+    },
+    {
+      "id": 15,
+      "bank": "03",
+      "start": "0x00CA6A",
+      "end": "0x00CA89",
+      "byte_length": 32,
+      "en": "No. I only just arrived.",
+      "status": "done"
+    },
+    {
+      "id": 16,
+      "bank": "03",
+      "start": "0x00CA8F",
+      "end": "0x00CA9F",
+      "byte_length": 17,
+      "en": "Hey, Tomoyo!",
+      "status": "done"
+    },
+    {
+      "id": 17,
+      "bank": "03",
+      "start": "0x00CAA3",
+      "end": "0x00CAD0",
+      "byte_length": 46,
+      "en": "Kero-chan is always so full of[BR]energy, isn't he?",
+      "status": "done"
+    },
+    {
+      "id": 18,
+      "bank": "03",
+      "start": "0x00CAD4",
+      "end": "0x00CADA",
+      "byte_length": 7,
+      "en": "Yeah!",
+      "status": "done"
+    },
+    {
+      "id": 19,
+      "bank": "03",
+      "start": "0x00CAE3",
+      "end": "0x00CAF5",
+      "byte_length": 19,
+      "en": "Well then, shall we go?",
+      "status": "done"
+    },
+    {
+      "id": 20,
+      "bank": "03",
+      "start": "0x00CAF9",
+      "end": "0x00CB1A",
+      "byte_length": 34,
+      "en": "Tomoyo: \"Yes!\"[BR]Kero: \"Yeah!\"",
+      "status": "done"
+    },
+    {
+      "id": 21,
+      "bank": "03",
+      "start": "0x00CB2A",
+      "end": "0x00CB46",
+      "byte_length": 29,
+      "en": "Well then, I shall leave you[BR]here.",
+      "status": "done"
+    },
+    {
+      "id": 22,
+      "bank": "03",
+      "start": "0x00CB4F",
+      "end": "0x00CB6C",
+      "byte_length": 30,
+      "en": "Okay.[BR]See you, Tomoyo-chan.",
+      "status": "done"
+    },
+    {
+      "id": 23,
+      "bank": "03",
+      "start": "0x00CB72",
+      "end": "0x00CB80",
+      "byte_length": 15,
+      "en": "See ya, Tomoyo.",
+      "status": "done"
+    },
+    {
+      "id": 24,
+      "bank": "03",
+      "start": "0x00CB8A",
+      "end": "0x00CBA9",
+      "byte_length": 32,
+      "en": "All right.[BR]I'll be on my way, then.",
+      "status": "done"
+    },
+    {
+      "id": 25,
+      "bank": "03",
+      "start": "0x00CBB3",
+      "end": "0x00CBCF",
+      "byte_length": 29,
+      "en": "The zoo was fun, wasn't it?",
+      "status": "done"
+    },
+    {
+      "id": 26,
+      "bank": "03",
+      "start": "0x00CBD5",
+      "end": "0x00CBE7",
+      "byte_length": 19,
+      "en": "Eh, it was so-so.",
+      "status": "done"
+    },
+    {
+      "id": 27,
+      "bank": "03",
+      "start": "0x00CBEF",
+      "end": "0x00CC0B",
+      "byte_length": 29,
+      "en": "You had more fun than[BR]anyone!",
+      "status": "done"
+    },
+    {
+      "id": 28,
+      "bank": "03",
+      "start": "0x00CC11",
+      "end": "0x00CC23",
+      "byte_length": 19,
+      "en": "Did ya say somethin'?",
+      "status": "done"
+    },
+    {
+      "id": 29,
+      "bank": "03",
+      "start": "0x00CC27",
+      "end": "0x00CC33",
+      "byte_length": 13,
+      "en": "Not really...",
+      "status": "done"
+    },
+    {
+      "id": 30,
+      "bank": "03",
+      "start": "0x00CC46",
+      "end": "0x00CC62",
+      "byte_length": 29,
+      "en": "Tomoyo's cake sure was[BR]tasty.",
+      "status": "done"
+    },
+    {
+      "id": 31,
+      "bank": "03",
+      "start": "0x00CC6A",
+      "end": "0x00CC87",
+      "byte_length": 30,
+      "en": "Yeah.[BR]I wonder if I could make one,[BR]too.",
+      "status": "done"
+    },
+    {
+      "id": 32,
+      "bank": "03",
+      "start": "0x00CC8B",
+      "end": "0x00CC9F",
+      "byte_length": 21,
+      "en": "No way you could, Sakura.",
+      "status": "done"
+    },
+    {
+      "id": 33,
+      "bank": "03",
+      "start": "0x00CCA7",
+      "end": "0x00CCBF",
+      "byte_length": 25,
+      "en": "What did you saaaay?!!!",
+      "status": "done"
+    },
+    {
+      "id": 34,
+      "bank": "03",
+      "start": "0x00CCD2",
+      "end": "0x00CD01",
+      "byte_length": 48,
+      "en": "Ah! It's Chiharu-chan.[BR]Kero-chan, pretend to be a[BR]doll!",
+      "status": "done"
+    },
+    {
+      "id": 35,
+      "bank": "03",
+      "start": "0x00CD09",
+      "end": "0x00CD17",
+      "byte_length": 15,
+      "en": "Chiharu-chaan!",
+      "status": "done"
+    },
+    {
+      "id": 36,
+      "bank": "03",
+      "start": "0x00CD21",
+      "end": "0x00CD3C",
+      "byte_length": 28,
+      "en": "Sakura-chan,[BR]are you going somewhere?",
+      "status": "done"
+    },
+    {
+      "id": 37,
+      "bank": "03",
+      "start": "0x00CD45",
+      "end": "0x00CD71",
+      "byte_length": 45,
+      "en": "Yeah.[BR]I'm on my way to Maki-san's[BR]shop.",
+      "status": "done"
+    },
+    {
+      "id": 38,
+      "bank": "03",
+      "start": "0x00CD7B",
+      "end": "0x00CDC5",
+      "byte_length": 75,
+      "en": "Oh, I see.[BR]I just came from there myself.[BR]I think Rika-chan is still there.",
+      "status": "done"
+    },
+    {
+      "id": 39,
+      "bank": "03",
+      "start": "0x00CDCE",
+      "end": "0x00CDFB",
+      "byte_length": 46,
+      "en": "Then I'll go and see.[BR]Bye, Chiharu-chan.",
+      "status": "done"
+    },
+    {
+      "id": 40,
+      "bank": "03",
+      "start": "0x00CE05",
+      "end": "0x00CE0D",
+      "byte_length": 9,
+      "en": "Bye.",
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,3274 @@
+{
+  "bank": "0C",
+  "format": "en: printable ASCII; [BR] = line break (C2). A trailing [BR] is optional (the builder always ends the string with C2 FB <return>). status: todo|draft|done.",
+  "count": 363,
+  "entries": [
+    {
+      "id": 1823,
+      "bank": "0C",
+      "start": "0x03000F",
+      "end": "0x030068",
+      "byte_length": 90,
+      "en": "Kero-chan. There's a school[BR]festival at Big Brother's[BR]school. Please watch the[BR]house, okay?",
+      "status": "done"
+    },
+    {
+      "id": 1824,
+      "bank": "0C",
+      "start": "0x03006E",
+      "end": "0x030083",
+      "byte_length": 22,
+      "en": "Sure. Be careful.",
+      "status": "done"
+    },
+    {
+      "id": 1825,
+      "bank": "0C",
+      "start": "0x030098",
+      "end": "0x0300C4",
+      "byte_length": 45,
+      "en": "Uu... What a lovely story, a[BR]story that makes ya cry...",
+      "status": "done"
+    },
+    {
+      "id": 1826,
+      "bank": "0C",
+      "start": "0x0300CA",
+      "end": "0x0300ED",
+      "byte_length": 36,
+      "en": "Uu. It's the love between[BR]parent and child, after all.",
+      "status": "done"
+    },
+    {
+      "id": 1827,
+      "bank": "0C",
+      "start": "0x0300F1",
+      "end": "0x030120",
+      "byte_length": 48,
+      "en": "Sakura: \"The play Big Brother[BR]is in!\"",
+      "status": "done"
+    },
+    {
+      "id": 1828,
+      "bank": "0C",
+      "start": "0x030126",
+      "end": "0x03013E",
+      "byte_length": 25,
+      "en": "Kero: \"What's wrong?!\"",
+      "status": "done"
+    },
+    {
+      "id": 1829,
+      "bank": "0C",
+      "start": "0x030142",
+      "end": "0x03017D",
+      "byte_length": 60,
+      "en": "Sakura: \"Mist came out, and[BR]the set got wrecked.\"",
+      "status": "done"
+    },
+    {
+      "id": 1830,
+      "bank": "0C",
+      "start": "0x030181",
+      "end": "0x0301AC",
+      "byte_length": 44,
+      "en": "Kero: \"That's the Mist card!\"",
+      "status": "done"
+    },
+    {
+      "id": 1831,
+      "bank": "0C",
+      "start": "0x0301B0",
+      "end": "0x0301FA",
+      "byte_length": 75,
+      "en": "Kero: \"The mist corrodes[BR]everything it touches!\"",
+      "status": "done"
+    },
+    {
+      "id": 1832,
+      "bank": "0C",
+      "start": "0x0301FE",
+      "end": "0x030227",
+      "byte_length": 42,
+      "en": "Kero: \"Hurry, or it'll all come[BR]crashin' down!\"",
+      "status": "done"
+    },
+    {
+      "id": 1833,
+      "bank": "0C",
+      "start": "0x03022B",
+      "end": "0x030271",
+      "byte_length": 71,
+      "en": "Kero: \"Ya just gotta wrap up[BR]all the mist together!\"",
+      "status": "done"
+    },
+    {
+      "id": 1834,
+      "bank": "0C",
+      "start": "0x030275",
+      "end": "0x0302B5",
+      "byte_length": 65,
+      "en": "Sakura: \"Wrap it... Wrap it up...[BR]Ah!\"",
+      "status": "done"
+    },
+    {
+      "id": 1835,
+      "bank": "0C",
+      "start": "0x0302BB",
+      "end": "0x0302CF",
+      "byte_length": 21,
+      "en": "Sakura: \"Release!\"",
+      "status": "done"
+    },
+    {
+      "id": 1836,
+      "bank": "0C",
+      "start": "0x0302D3",
+      "end": "0x030327",
+      "byte_length": 85,
+      "en": "Sakura: \"O shadow! Gather up[BR]all the mist and wrap it inside[BR]you! Shadow!\"",
+      "status": "done"
+    },
+    {
+      "id": 1837,
+      "bank": "0C",
+      "start": "0x03032E",
+      "end": "0x030378",
+      "byte_length": 75,
+      "en": "Sakura: \"Return to the form[BR]you were meant to be! Clow[BR]Card!\"",
+      "status": "done"
+    },
+    {
+      "id": 1838,
+      "bank": "0C",
+      "start": "0x030380",
+      "end": "0x030392",
+      "byte_length": 19,
+      "en": "Kero: \"Did it work?\"",
+      "status": "done"
+    },
+    {
+      "id": 1839,
+      "bank": "0C",
+      "start": "0x030396",
+      "end": "0x0303A6",
+      "byte_length": 17,
+      "en": "Sakura: \"Yeah.\"",
+      "status": "done"
+    },
+    {
+      "id": 1840,
+      "bank": "0C",
+      "start": "0x0303AD",
+      "end": "0x0303C1",
+      "byte_length": 21,
+      "en": "Kero: \"Well done!\"",
+      "status": "done"
+    },
+    {
+      "id": 1841,
+      "bank": "0C",
+      "start": "0x0303C5",
+      "end": "0x0303FA",
+      "byte_length": 54,
+      "en": "Sakura: \"Thank you,[BR]Kero-chan. See you.\"",
+      "status": "done"
+    },
+    {
+      "id": 1842,
+      "bank": "0C",
+      "start": "0x030407",
+      "end": "0x030413",
+      "byte_length": 13,
+      "en": "Aaaaaah!",
+      "status": "done"
+    },
+    {
+      "id": 1843,
+      "bank": "0C",
+      "start": "0x030416",
+      "end": "0x03042E",
+      "byte_length": 25,
+      "en": "The drama ended already...",
+      "status": "done"
+    },
+    {
+      "id": 1844,
+      "bank": "0C",
+      "start": "0x03044E",
+      "end": "0x0304A3",
+      "byte_length": 86,
+      "en": "Hey, Kero-chan. Maybe[BR]collecting the Clow Cards[BR]really is too much for me...",
+      "status": "done"
+    },
+    {
+      "id": 1845,
+      "bank": "0C",
+      "start": "0x0304A9",
+      "end": "0x0304E1",
+      "byte_length": 57,
+      "en": "Hmmm. Maybe the way things[BR]are now won't do. In that[BR]case...",
+      "status": "done"
+    },
+    {
+      "id": 1846,
+      "bank": "0C",
+      "start": "0x0304E5",
+      "end": "0x0304FD",
+      "byte_length": 25,
+      "en": "Kero-chan, are you listening?",
+      "status": "done"
+    },
+    {
+      "id": 1847,
+      "bank": "0C",
+      "start": "0x030501",
+      "end": "0x03050B",
+      "byte_length": 11,
+      "en": "Hmmmm.",
+      "status": "done"
+    },
+    {
+      "id": 1848,
+      "bank": "0C",
+      "start": "0x030513",
+      "end": "0x030523",
+      "byte_length": 17,
+      "en": "Kero-chan!!!",
+      "status": "done"
+    },
+    {
+      "id": 1849,
+      "bank": "0C",
+      "start": "0x03052B",
+      "end": "0x030542",
+      "byte_length": 24,
+      "en": "Uwah! You startled me!",
+      "status": "done"
+    },
+    {
+      "id": 1850,
+      "bank": "0C",
+      "start": "0x03054A",
+      "end": "0x030558",
+      "byte_length": 15,
+      "en": "What were you doing?",
+      "status": "done"
+    },
+    {
+      "id": 1851,
+      "bank": "0C",
+      "start": "0x03055E",
+      "end": "0x0305B7",
+      "byte_length": 90,
+      "en": "What, ya ask? I was thinkin'[BR]of a way for you to beat that[BR]brat, Sakura.",
+      "status": "done"
+    },
+    {
+      "id": 1852,
+      "bank": "0C",
+      "start": "0x0305BF",
+      "end": "0x0305CB",
+      "byte_length": 13,
+      "en": "Huh! Really?",
+      "status": "done"
+    },
+    {
+      "id": 1853,
+      "bank": "0C",
+      "start": "0x0305CF",
+      "end": "0x0305E7",
+      "byte_length": 25,
+      "en": "That way is...",
+      "status": "done"
+    },
+    {
+      "id": 1854,
+      "bank": "0C",
+      "start": "0x0305EB",
+      "end": "0x0305F7",
+      "byte_length": 13,
+      "en": "The way is?",
+      "status": "done"
+    },
+    {
+      "id": 1855,
+      "bank": "0C",
+      "start": "0x0305FB",
+      "end": "0x030613",
+      "byte_length": 25,
+      "en": "The way is......",
+      "status": "done"
+    },
+    {
+      "id": 1856,
+      "bank": "0C",
+      "start": "0x030617",
+      "end": "0x030627",
+      "byte_length": 17,
+      "en": "I forgot it.",
+      "status": "done"
+    },
+    {
+      "id": 1857,
+      "bank": "0C",
+      "start": "0x03062F",
+      "end": "0x030652",
+      "byte_length": 36,
+      "en": "Geez! And I was listening with[BR]such high hopes!",
+      "status": "done"
+    },
+    {
+      "id": 1858,
+      "bank": "0C",
+      "start": "0x030658",
+      "end": "0x0306B3",
+      "byte_length": 92,
+      "en": "I really did think of it! But you[BR]yelled and startled me,[BR]Sakura, so I forgot!",
+      "status": "done"
+    },
+    {
+      "id": 1859,
+      "bank": "0C",
+      "start": "0x0306B7",
+      "end": "0x0306D5",
+      "byte_length": 31,
+      "en": "I didn't yell.",
+      "status": "done"
+    },
+    {
+      "id": 1860,
+      "bank": "0C",
+      "start": "0x0306D9",
+      "end": "0x0306E9",
+      "byte_length": 17,
+      "en": "It was a yell!",
+      "status": "done"
+    },
+    {
+      "id": 1861,
+      "bank": "0C",
+      "start": "0x0306ED",
+      "end": "0x0306F9",
+      "byte_length": 13,
+      "en": "Was not!",
+      "status": "done"
+    },
+    {
+      "id": 1862,
+      "bank": "0C",
+      "start": "0x0306FD",
+      "end": "0x030754",
+      "byte_length": 88,
+      "en": "Ahhh! I need a place where I[BR]can think more calmly!",
+      "status": "done"
+    },
+    {
+      "id": 1863,
+      "bank": "0C",
+      "start": "0x030758",
+      "end": "0x030787",
+      "byte_length": 48,
+      "en": "A peaceful place where Sakura[BR]won't bother me.",
+      "status": "done"
+    },
+    {
+      "id": 1864,
+      "bank": "0C",
+      "start": "0x03078B",
+      "end": "0x0307A7",
+      "byte_length": 29,
+      "en": "I'm not bothering you!",
+      "status": "done"
+    },
+    {
+      "id": 1865,
+      "bank": "0C",
+      "start": "0x0307AB",
+      "end": "0x0307BF",
+      "byte_length": 21,
+      "en": "Ya are botherin' me!",
+      "status": "done"
+    },
+    {
+      "id": 1866,
+      "bank": "0C",
+      "start": "0x0307C3",
+      "end": "0x0307CD",
+      "byte_length": 11,
+      "en": "Am not!",
+      "status": "done"
+    },
+    {
+      "id": 1867,
+      "bank": "0C",
+      "start": "0x0307D1",
+      "end": "0x0307DD",
+      "byte_length": 13,
+      "en": "Are too!!!",
+      "status": "done"
+    },
+    {
+      "id": 1868,
+      "bank": "0C",
+      "start": "0x0307E1",
+      "end": "0x030813",
+      "byte_length": 51,
+      "en": "Are not!!! Kero-chan, you[BR]dummy! Fine, see if I care!",
+      "status": "done"
+    },
+    {
+      "id": 1869,
+      "bank": "0C",
+      "start": "0x03081C",
+      "end": "0x030830",
+      "byte_length": 21,
+      "en": "Hey, what're ya doin'!",
+      "status": "done"
+    },
+    {
+      "id": 1870,
+      "bank": "0C",
+      "start": "0x030836",
+      "end": "0x03086B",
+      "byte_length": 54,
+      "en": "And just when I'd come up[BR]with a good idea, too.",
+      "status": "done"
+    },
+    {
+      "id": 1871,
+      "bank": "0C",
+      "start": "0x030871",
+      "end": "0x030892",
+      "byte_length": 34,
+      "en": "That's it! I'll make myself a[BR]room.",
+      "status": "done"
+    },
+    {
+      "id": 1872,
+      "bank": "0C",
+      "start": "0x030898",
+      "end": "0x0308AC",
+      "byte_length": 21,
+      "en": "Where would be a good spot?",
+      "status": "done"
+    },
+    {
+      "id": 1873,
+      "bank": "0C",
+      "start": "0x0308B2",
+      "end": "0x0308DC",
+      "byte_length": 43,
+      "en": "That's it! The drawer of[BR]Sakura's desk would be good!",
+      "status": "done"
+    },
+    {
+      "id": 1874,
+      "bank": "0C",
+      "start": "0x0308E0",
+      "end": "0x030901",
+      "byte_length": 34,
+      "en": "All right! Let's give it a shot.",
+      "status": "done"
+    },
+    {
+      "id": 1875,
+      "bank": "0C",
+      "start": "0x030907",
+      "end": "0x03091F",
+      "byte_length": 25,
+      "en": "It's dark, so I can't see well.",
+      "status": "done"
+    },
+    {
+      "id": 1876,
+      "bank": "0C",
+      "start": "0x03092E",
+      "end": "0x03093E",
+      "byte_length": 17,
+      "en": "Right here! Right here!",
+      "status": "done"
+    },
+    {
+      "id": 1877,
+      "bank": "0C",
+      "start": "0x030941",
+      "end": "0x030981",
+      "byte_length": 65,
+      "en": "There's all kinds of stuff in[BR]here, huh. It's in the way, so[BR]out it goes!",
+      "status": "done"
+    },
+    {
+      "id": 1878,
+      "bank": "0C",
+      "start": "0x030990",
+      "end": "0x0309BB",
+      "byte_length": 44,
+      "en": "All right, it's done! If I do say[BR]so myself, it turned out great!",
+      "status": "done"
+    },
+    {
+      "id": 1879,
+      "bank": "0C",
+      "start": "0x0309C7",
+      "end": "0x0309E3",
+      "byte_length": 29,
+      "en": "Sakura: \"Huh? Kero-chan?\"",
+      "status": "done"
+    },
+    {
+      "id": 1880,
+      "bank": "0C",
+      "start": "0x0309E7",
+      "end": "0x0309F5",
+      "byte_length": 15,
+      "en": "Over here, here.",
+      "status": "done"
+    },
+    {
+      "id": 1881,
+      "bank": "0C",
+      "start": "0x0309FF",
+      "end": "0x030A03",
+      "byte_length": 5,
+      "en": "Huh?",
+      "status": "done"
+    },
+    {
+      "id": 1882,
+      "bank": "0C",
+      "start": "0x030A07",
+      "end": "0x030A13",
+      "byte_length": 13,
+      "en": "I said, over here.",
+      "status": "done"
+    },
+    {
+      "id": 1883,
+      "bank": "0C",
+      "start": "0x030A17",
+      "end": "0x030A1B",
+      "byte_length": 5,
+      "en": "Huh?",
+      "status": "done"
+    },
+    {
+      "id": 1884,
+      "bank": "0C",
+      "start": "0x030A2B",
+      "end": "0x030A57",
+      "byte_length": 45,
+      "en": "How is it? I thought of it last[BR]night and made it.",
+      "status": "done"
+    },
+    {
+      "id": 1885,
+      "bank": "0C",
+      "start": "0x030A5B",
+      "end": "0x030A8C",
+      "byte_length": 50,
+      "en": "For somethin' made in one[BR]night, it turned out pretty[BR]good, huh.",
+      "status": "done"
+    },
+    {
+      "id": 1886,
+      "bank": "0C",
+      "start": "0x030A90",
+      "end": "0x030AEB",
+      "byte_length": 92,
+      "en": "Now, if I put in a somewhat[BR]fancy sofa and set out a[BR]stylish table...",
+      "status": "done"
+    },
+    {
+      "id": 1887,
+      "bank": "0C",
+      "start": "0x030AF3",
+      "end": "0x030B28",
+      "byte_length": 54,
+      "en": "Th-this is... What about the[BR]things that were in the[BR]drawer...?",
+      "status": "done"
+    },
+    {
+      "id": 1888,
+      "bank": "0C",
+      "start": "0x030B2C",
+      "end": "0x030B34",
+      "byte_length": 9,
+      "en": "Over there.",
+      "status": "done"
+    },
+    {
+      "id": 1889,
+      "bank": "0C",
+      "start": "0x030B46",
+      "end": "0x030B56",
+      "byte_length": 17,
+      "en": "What're ya doin'!",
+      "status": "done"
+    },
+    {
+      "id": 1890,
+      "bank": "0C",
+      "start": "0x030B5E",
+      "end": "0x030B85",
+      "byte_length": 40,
+      "en": "Y-you made a total mess of[BR]the drawer!",
+      "status": "done"
+    },
+    {
+      "id": 1891,
+      "bank": "0C",
+      "start": "0x030B8B",
+      "end": "0x030BD2",
+      "byte_length": 72,
+      "en": "Ahh, the room I worked so[BR]hard to make... This is too[BR]cruel.",
+      "status": "done"
+    },
+    {
+      "id": 1892,
+      "bank": "0C",
+      "start": "0x030BD6",
+      "end": "0x030BF0",
+      "byte_length": 27,
+      "en": "The cruel one is you,[BR]Kero-chan!",
+      "status": "done"
+    },
+    {
+      "id": 1893,
+      "bank": "0C",
+      "start": "0x030BF6",
+      "end": "0x030C02",
+      "byte_length": 13,
+      "en": "A wild beast.",
+      "status": "done"
+    },
+    {
+      "id": 1894,
+      "bank": "0C",
+      "start": "0x030C06",
+      "end": "0x030C0A",
+      "byte_length": 5,
+      "en": "Huh?",
+      "status": "done"
+    },
+    {
+      "id": 1895,
+      "bank": "0C",
+      "start": "0x030C10",
+      "end": "0x030C31",
+      "byte_length": 34,
+      "en": "If not a wild beast, then a[BR]monster.",
+      "status": "done"
+    },
+    {
+      "id": 1896,
+      "bank": "0C",
+      "start": "0x030C35",
+      "end": "0x030C47",
+      "byte_length": 19,
+      "en": "Wh-what did you say?",
+      "status": "done"
+    },
+    {
+      "id": 1897,
+      "bank": "0C",
+      "start": "0x030C4B",
+      "end": "0x030C9E",
+      "byte_length": 84,
+      "en": "Ya wrecked my room, so I[BR]called ya a monster. Sakura[BR]the Monster.",
+      "status": "done"
+    },
+    {
+      "id": 1898,
+      "bank": "0C",
+      "start": "0x030CA8",
+      "end": "0x030CB8",
+      "byte_length": 17,
+      "en": "...!!!!!",
+      "status": "done"
+    },
+    {
+      "id": 1899,
+      "bank": "0C",
+      "start": "0x030CCC",
+      "end": "0x030CE3",
+      "byte_length": 24,
+      "en": "You dummy, Sakura! Humph!",
+      "status": "done"
+    },
+    {
+      "id": 1900,
+      "bank": "0C",
+      "start": "0x030CEC",
+      "end": "0x030CF4",
+      "byte_length": 9,
+      "en": "What's this?",
+      "status": "done"
+    },
+    {
+      "id": 1901,
+      "bank": "0C",
+      "start": "0x030CFA",
+      "end": "0x030D25",
+      "byte_length": 44,
+      "en": "Chocolate! One piece should be[BR]fine, right?",
+      "status": "done"
+    },
+    {
+      "id": 1902,
+      "bank": "0C",
+      "start": "0x030D2D",
+      "end": "0x030D41",
+      "byte_length": 21,
+      "en": "This... is pretty good.",
+      "status": "done"
+    },
+    {
+      "id": 1903,
+      "bank": "0C",
+      "start": "0x030D45",
+      "end": "0x030D8F",
+      "byte_length": 75,
+      "en": "I've never had chocolate this[BR]tasty before... *hic* What kind[BR]of chocolate is this?",
+      "status": "done"
+    },
+    {
+      "id": 1904,
+      "bank": "0C",
+      "start": "0x030D9C",
+      "end": "0x030DB6",
+      "byte_length": 27,
+      "en": "I'm goin' outside for a bit~.",
+      "status": "done"
+    },
+    {
+      "id": 1905,
+      "bank": "0C",
+      "start": "0x030DC0",
+      "end": "0x030DF1",
+      "byte_length": 50,
+      "en": "Actually, y'know~, my real[BR]name's Kerberos~.",
+      "status": "done"
+    },
+    {
+      "id": 1906,
+      "bank": "0C",
+      "start": "0x030DF7",
+      "end": "0x030E3D",
+      "byte_length": 71,
+      "en": "Right, mister, you get it, don't[BR]ya? I've been guardin' the[BR]book all this time.",
+      "status": "done"
+    },
+    {
+      "id": 1907,
+      "bank": "0C",
+      "start": "0x030E41",
+      "end": "0x030E83",
+      "byte_length": 67,
+      "en": "Rain or shine. I've had all[BR]kinds of hard times~.",
+      "status": "done"
+    },
+    {
+      "id": 1908,
+      "bank": "0C",
+      "start": "0x030E87",
+      "end": "0x030EA3",
+      "byte_length": 29,
+      "en": "Doll: \"......\"",
+      "status": "done"
+    },
+    {
+      "id": 1909,
+      "bank": "0C",
+      "start": "0x030EA7",
+      "end": "0x030F0A",
+      "byte_length": 100,
+      "en": "...You're the only one who'll[BR]listen to me, mister... Fwaa,[BR]I'm gettin' kinda sleepy.",
+      "status": "done"
+    },
+    {
+      "id": 1910,
+      "bank": "0C",
+      "start": "0x030F1E",
+      "end": "0x030F34",
+      "byte_length": 23,
+      "en": "Where is this?... Where am I?",
+      "status": "done"
+    },
+    {
+      "id": 1911,
+      "bank": "0C",
+      "start": "0x030F3E",
+      "end": "0x030F50",
+      "byte_length": 19,
+      "en": "Breakfast is ready.",
+      "status": "done"
+    },
+    {
+      "id": 1912,
+      "bank": "0C",
+      "start": "0x030F54",
+      "end": "0x030F60",
+      "byte_length": 13,
+      "en": "(Who's that?)",
+      "status": "done"
+    },
+    {
+      "id": 1913,
+      "bank": "0C",
+      "start": "0x030F64",
+      "end": "0x030F84",
+      "byte_length": 33,
+      "en": "What's your name?",
+      "status": "done"
+    },
+    {
+      "id": 1914,
+      "bank": "0C",
+      "start": "0x030F88",
+      "end": "0x030F92",
+      "byte_length": 11,
+      "en": "(Huh?)",
+      "status": "done"
+    },
+    {
+      "id": 1915,
+      "bank": "0C",
+      "start": "0x030F9A",
+      "end": "0x030FC7",
+      "byte_length": 46,
+      "en": "Don't you like milk? You're a[BR]kitty, aren't you?",
+      "status": "done"
+    },
+    {
+      "id": 1916,
+      "bank": "0C",
+      "start": "0x030FCD",
+      "end": "0x030FD5",
+      "byte_length": 9,
+      "en": "Chau!",
+      "status": "done"
+    },
+    {
+      "id": 1917,
+      "bank": "0C",
+      "start": "0x030FDC",
+      "end": "0x030FEA",
+      "byte_length": 15,
+      "en": "(Oops.)",
+      "status": "done"
+    },
+    {
+      "id": 1918,
+      "bank": "0C",
+      "start": "0x030FF2",
+      "end": "0x030FFE",
+      "byte_length": 13,
+      "en": "Kyahahaha.",
+      "status": "done"
+    },
+    {
+      "id": 1919,
+      "bank": "0C",
+      "start": "0x031008",
+      "end": "0x031046",
+      "byte_length": 63,
+      "en": "What a funny cry. So you're[BR]Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 1920,
+      "bank": "0C",
+      "start": "0x03104C",
+      "end": "0x031054",
+      "byte_length": 9,
+      "en": "Chau.",
+      "status": "done"
+    },
+    {
+      "id": 1921,
+      "bank": "0C",
+      "start": "0x031058",
+      "end": "0x031068",
+      "byte_length": 17,
+      "en": "You're Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 1922,
+      "bank": "0C",
+      "start": "0x03106C",
+      "end": "0x0310B8",
+      "byte_length": 77,
+      "en": "Mother: \"Akane-chaan. Could[BR]you help me for a moment?\"",
+      "status": "done"
+    },
+    {
+      "id": 1923,
+      "bank": "0C",
+      "start": "0x0310C0",
+      "end": "0x0310EE",
+      "byte_length": 47,
+      "en": "Coming! Wait just a moment,[BR]Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 1924,
+      "bank": "0C",
+      "start": "0x0310F8",
+      "end": "0x031132",
+      "byte_length": 59,
+      "en": "Haa. I was thirsty, so the milk[BR]tastes great.",
+      "status": "done"
+    },
+    {
+      "id": 1925,
+      "bank": "0C",
+      "start": "0x031136",
+      "end": "0x031154",
+      "byte_length": 31,
+      "en": "???: \"Have a good day!\"",
+      "status": "done"
+    },
+    {
+      "id": 1926,
+      "bank": "0C",
+      "start": "0x03115E",
+      "end": "0x031183",
+      "byte_length": 38,
+      "en": "Oh, you ate it all up. Good job.",
+      "status": "done"
+    },
+    {
+      "id": 1927,
+      "bank": "0C",
+      "start": "0x03118B",
+      "end": "0x0311BC",
+      "byte_length": 50,
+      "en": "Today, Akane and Chau-chan[BR]will watch the house.",
+      "status": "done"
+    },
+    {
+      "id": 1928,
+      "bank": "0C",
+      "start": "0x0311C0",
+      "end": "0x0311E5",
+      "byte_length": 38,
+      "en": "(So this little girl's name is[BR]Akane.)",
+      "status": "done"
+    },
+    {
+      "id": 1929,
+      "bank": "0C",
+      "start": "0x0311E9",
+      "end": "0x031203",
+      "byte_length": 27,
+      "en": "Mama has to go to work, you[BR]see.",
+      "status": "done"
+    },
+    {
+      "id": 1930,
+      "bank": "0C",
+      "start": "0x031207",
+      "end": "0x031240",
+      "byte_length": 58,
+      "en": "(Huh, a little kid like this[BR]watchin' the house alone?)",
+      "status": "done"
+    },
+    {
+      "id": 1931,
+      "bank": "0C",
+      "start": "0x03124A",
+      "end": "0x031262",
+      "byte_length": 25,
+      "en": "That's Papa in heaven.",
+      "status": "done"
+    },
+    {
+      "id": 1932,
+      "bank": "0C",
+      "start": "0x03126C",
+      "end": "0x031293",
+      "byte_length": 40,
+      "en": "Papa went to heaven, you see.",
+      "status": "done"
+    },
+    {
+      "id": 1933,
+      "bank": "0C",
+      "start": "0x031297",
+      "end": "0x0312A7",
+      "byte_length": 17,
+      "en": ".........",
+      "status": "done"
+    },
+    {
+      "id": 1934,
+      "bank": "0C",
+      "start": "0x0312AB",
+      "end": "0x03130C",
+      "byte_length": 98,
+      "en": "Mama's going to work too, so[BR]Akane will watch the house.[BR]Chau-chan, let's watch the[BR]house together, okay?",
+      "status": "done"
+    },
+    {
+      "id": 1935,
+      "bank": "0C",
+      "start": "0x031313",
+      "end": "0x03135B",
+      "byte_length": 73,
+      "en": "(I see... Her family is a lot like[BR]Sakura's...)",
+      "status": "done"
+    },
+    {
+      "id": 1936,
+      "bank": "0C",
+      "start": "0x03135F",
+      "end": "0x03138E",
+      "byte_length": 48,
+      "en": "Akane: \"Oh, Mama! Yeah, it's[BR]Akane.\"",
+      "status": "done"
+    },
+    {
+      "id": 1937,
+      "bank": "0C",
+      "start": "0x031392",
+      "end": "0x0313E4",
+      "byte_length": 83,
+      "en": "Akane: \"...Yeah... yeah. I'm[BR]okay... yeah. Bye-bye.\"",
+      "status": "done"
+    },
+    {
+      "id": 1938,
+      "bank": "0C",
+      "start": "0x0313EE",
+      "end": "0x031413",
+      "byte_length": 38,
+      "en": "Mama says she'll be late again[BR]today...",
+      "status": "done"
+    },
+    {
+      "id": 1939,
+      "bank": "0C",
+      "start": "0x031417",
+      "end": "0x031431",
+      "byte_length": 27,
+      "en": "TV: \"Papaa. Mamaa.\"",
+      "status": "done"
+    },
+    {
+      "id": 1940,
+      "bank": "0C",
+      "start": "0x031439",
+      "end": "0x031441",
+      "byte_length": 9,
+      "en": "(Ah!)",
+      "status": "done"
+    },
+    {
+      "id": 1941,
+      "bank": "0C",
+      "start": "0x031445",
+      "end": "0x031465",
+      "byte_length": 33,
+      "en": "Chau, chau, chau, chau.",
+      "status": "done"
+    },
+    {
+      "id": 1942,
+      "bank": "0C",
+      "start": "0x031469",
+      "end": "0x031477",
+      "byte_length": 15,
+      "en": "Chau-chan?",
+      "status": "done"
+    },
+    {
+      "id": 1943,
+      "bank": "0C",
+      "start": "0x03147F",
+      "end": "0x031497",
+      "byte_length": 25,
+      "en": "...Hehe, hehe...",
+      "status": "done"
+    },
+    {
+      "id": 1944,
+      "bank": "0C",
+      "start": "0x03149B",
+      "end": "0x0314AF",
+      "byte_length": 21,
+      "en": "...Kyahahaha.",
+      "status": "done"
+    },
+    {
+      "id": 1945,
+      "bank": "0C",
+      "start": "0x0314B5",
+      "end": "0x0314C5",
+      "byte_length": 17,
+      "en": "Chau, chau.",
+      "status": "done"
+    },
+    {
+      "id": 1946,
+      "bank": "0C",
+      "start": "0x0314D0",
+      "end": "0x0314EF",
+      "byte_length": 32,
+      "en": "Sakura must be worried about[BR]me.",
+      "status": "done"
+    },
+    {
+      "id": 1947,
+      "bank": "0C",
+      "start": "0x0314F5",
+      "end": "0x03151D",
+      "byte_length": 41,
+      "en": "![BR]That's it. I'll send a fax to[BR]Sakura's house.",
+      "status": "done"
+    },
+    {
+      "id": 1948,
+      "bank": "0C",
+      "start": "0x031520",
+      "end": "0x03153E",
+      "byte_length": 31,
+      "en": "All right, hurry up, hurry up.",
+      "status": "done"
+    },
+    {
+      "id": 1949,
+      "bank": "0C",
+      "start": "0x031542",
+      "end": "0x03155A",
+      "byte_length": 25,
+      "en": "Akane: \"Chau-chan!\"",
+      "status": "done"
+    },
+    {
+      "id": 1950,
+      "bank": "0C",
+      "start": "0x03155E",
+      "end": "0x0315C1",
+      "byte_length": 100,
+      "en": "Akane: \"Mommy made some[BR]food for Chau-chan too,[BR]okay~.\"",
+      "status": "done"
+    },
+    {
+      "id": 1951,
+      "bank": "0C",
+      "start": "0x0315D2",
+      "end": "0x0315F0",
+      "byte_length": 31,
+      "en": "I have to bring in the laundry.",
+      "status": "done"
+    },
+    {
+      "id": 1952,
+      "bank": "0C",
+      "start": "0x0315F7",
+      "end": "0x03164B",
+      "byte_length": 85,
+      "en": "(Still, what should I do? I[BR]can't stay here forever, after[BR]all.)",
+      "status": "done"
+    },
+    {
+      "id": 1953,
+      "bank": "0C",
+      "start": "0x031655",
+      "end": "0x031663",
+      "byte_length": 15,
+      "en": "Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 1954,
+      "bank": "0C",
+      "start": "0x03166D",
+      "end": "0x031687",
+      "byte_length": 27,
+      "en": "Chau-chan, you can fly.",
+      "status": "done"
+    },
+    {
+      "id": 1955,
+      "bank": "0C",
+      "start": "0x03168D",
+      "end": "0x0316A9",
+      "byte_length": 29,
+      "en": "I said chau. Chau, chau.",
+      "status": "done"
+    },
+    {
+      "id": 1956,
+      "bank": "0C",
+      "start": "0x0316B1",
+      "end": "0x0316EA",
+      "byte_length": 58,
+      "en": "Amazing, Chau-chan! I want to[BR]try flying too.",
+      "status": "done"
+    },
+    {
+      "id": 1957,
+      "bank": "0C",
+      "start": "0x0316EE",
+      "end": "0x03171D",
+      "byte_length": 48,
+      "en": "Then I could see my daddy in[BR]heaven.",
+      "status": "done"
+    },
+    {
+      "id": 1958,
+      "bank": "0C",
+      "start": "0x031723",
+      "end": "0x03175B",
+      "byte_length": 57,
+      "en": "(No way. Ya can't meet people[BR]who've passed away.)",
+      "status": "done"
+    },
+    {
+      "id": 1959,
+      "bank": "0C",
+      "start": "0x03175F",
+      "end": "0x031791",
+      "byte_length": 51,
+      "en": "(...I get that ya want to see[BR]him, though... Hm?)",
+      "status": "done"
+    },
+    {
+      "id": 1960,
+      "bank": "0C",
+      "start": "0x031795",
+      "end": "0x03179D",
+      "byte_length": 9,
+      "en": "Waaah.",
+      "status": "done"
+    },
+    {
+      "id": 1961,
+      "bank": "0C",
+      "start": "0x0317A3",
+      "end": "0x0317AB",
+      "byte_length": 9,
+      "en": "What is it?",
+      "status": "done"
+    },
+    {
+      "id": 1962,
+      "bank": "0C",
+      "start": "0x0317B1",
+      "end": "0x0317E1",
+      "byte_length": 49,
+      "en": "Waah. Hey, look, look. I can fly[BR]too.",
+      "status": "done"
+    },
+    {
+      "id": 1963,
+      "bank": "0C",
+      "start": "0x0317ED",
+      "end": "0x0317FF",
+      "byte_length": 19,
+      "en": "I'm flying, I'm flying!",
+      "status": "done"
+    },
+    {
+      "id": 1964,
+      "bank": "0C",
+      "start": "0x031806",
+      "end": "0x031827",
+      "byte_length": 34,
+      "en": "This ain't flyin'...",
+      "status": "done"
+    },
+    {
+      "id": 1965,
+      "bank": "0C",
+      "start": "0x03182D",
+      "end": "0x03183D",
+      "byte_length": 17,
+      "en": "It's a Clow Card!",
+      "status": "done"
+    },
+    {
+      "id": 1966,
+      "bank": "0C",
+      "start": "0x03184B",
+      "end": "0x031865",
+      "byte_length": 27,
+      "en": "Come on, Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 1967,
+      "bank": "0C",
+      "start": "0x031878",
+      "end": "0x031888",
+      "byte_length": 17,
+      "en": "Chau-chaan.",
+      "status": "done"
+    },
+    {
+      "id": 1968,
+      "bank": "0C",
+      "start": "0x031890",
+      "end": "0x0318BC",
+      "byte_length": 45,
+      "en": "Kyaa! Chau-chaan, I can't[BR]stop!",
+      "status": "done"
+    },
+    {
+      "id": 1969,
+      "bank": "0C",
+      "start": "0x0318C3",
+      "end": "0x0318CF",
+      "byte_length": 13,
+      "en": "Akaneee!",
+      "status": "done"
+    },
+    {
+      "id": 1970,
+      "bank": "0C",
+      "start": "0x0318D3",
+      "end": "0x031919",
+      "byte_length": 71,
+      "en": "She's floatin'! That means it's[BR]the Float card! Give Akane[BR]back!",
+      "status": "done"
+    },
+    {
+      "id": 1971,
+      "bank": "0C",
+      "start": "0x031921",
+      "end": "0x031931",
+      "byte_length": 17,
+      "en": "Chau-chaan!",
+      "status": "done"
+    },
+    {
+      "id": 1972,
+      "bank": "0C",
+      "start": "0x031936",
+      "end": "0x03197B",
+      "byte_length": 70,
+      "en": "Stop! At this rate, she'll really[BR]end up goin' to her daddy!",
+      "status": "done"
+    },
+    {
+      "id": 1973,
+      "bank": "0C",
+      "start": "0x03197F",
+      "end": "0x0319B2",
+      "byte_length": 52,
+      "en": "I'll show ya what I'm made of![BR]Akane, I'm comin'...",
+      "status": "done"
+    },
+    {
+      "id": 1974,
+      "bank": "0C",
+      "start": "0x0319BB",
+      "end": "0x0319D8",
+      "byte_length": 30,
+      "en": "No. After comin' this far...!",
+      "status": "done"
+    },
+    {
+      "id": 1975,
+      "bank": "0C",
+      "start": "0x0319DC",
+      "end": "0x0319F4",
+      "byte_length": 25,
+      "en": "Sakura: \"Kero-chaan.\"",
+      "status": "done"
+    },
+    {
+      "id": 1976,
+      "bank": "0C",
+      "start": "0x0319FA",
+      "end": "0x031A05",
+      "byte_length": 12,
+      "en": "![BR]Sakura!",
+      "status": "done"
+    },
+    {
+      "id": 1977,
+      "bank": "0C",
+      "start": "0x031A0B",
+      "end": "0x031A19",
+      "byte_length": 15,
+      "en": "Ya saved me!",
+      "status": "done"
+    },
+    {
+      "id": 1978,
+      "bank": "0C",
+      "start": "0x031A1C",
+      "end": "0x031A36",
+      "byte_length": 27,
+      "en": "...But why are you here?",
+      "status": "done"
+    },
+    {
+      "id": 1979,
+      "bank": "0C",
+      "start": "0x031A3F",
+      "end": "0x031A60",
+      "byte_length": 34,
+      "en": "Tomoyo-chan found you for[BR]me.",
+      "status": "done"
+    },
+    {
+      "id": 1980,
+      "bank": "0C",
+      "start": "0x031A67",
+      "end": "0x031A7B",
+      "byte_length": 21,
+      "en": "Huh, what card is that?",
+      "status": "done"
+    },
+    {
+      "id": 1981,
+      "bank": "0C",
+      "start": "0x031A81",
+      "end": "0x031AEB",
+      "byte_length": 107,
+      "en": "It's the Float card! A[BR]prankster that makes things[BR]float on their own. Seal it[BR]quick, or that little girl...",
+      "status": "done"
+    },
+    {
+      "id": 1982,
+      "bank": "0C",
+      "start": "0x031AF4",
+      "end": "0x031AFE",
+      "byte_length": 11,
+      "en": "Got it!",
+      "status": "done"
+    },
+    {
+      "id": 1983,
+      "bank": "0C",
+      "start": "0x031B12",
+      "end": "0x031B1E",
+      "byte_length": 13,
+      "en": "All right!",
+      "status": "done"
+    },
+    {
+      "id": 1984,
+      "bank": "0C",
+      "start": "0x031B2A",
+      "end": "0x031B32",
+      "byte_length": 9,
+      "en": "Akane?",
+      "status": "done"
+    },
+    {
+      "id": 1985,
+      "bank": "0C",
+      "start": "0x031B3C",
+      "end": "0x031B61",
+      "byte_length": 38,
+      "en": "...Mama... huh, Chau-chan?",
+      "status": "done"
+    },
+    {
+      "id": 1986,
+      "bank": "0C",
+      "start": "0x031B65",
+      "end": "0x031B7D",
+      "byte_length": 25,
+      "en": "Sakura: \"Chau-chan?\"",
+      "status": "done"
+    },
+    {
+      "id": 1987,
+      "bank": "0C",
+      "start": "0x031B83",
+      "end": "0x031B93",
+      "byte_length": 17,
+      "en": "Chau, chau!",
+      "status": "done"
+    },
+    {
+      "id": 1988,
+      "bank": "0C",
+      "start": "0x031B9B",
+      "end": "0x031BA5",
+      "byte_length": 11,
+      "en": "Thank goodness!",
+      "status": "done"
+    },
+    {
+      "id": 1989,
+      "bank": "0C",
+      "start": "0x031BB2",
+      "end": "0x031C2C",
+      "byte_length": 123,
+      "en": "Chau-chan, Mama changed her[BR]job so she can be with Akane.[BR]So we're moving.",
+      "status": "done"
+    },
+    {
+      "id": 1990,
+      "bank": "0C",
+      "start": "0x031C32",
+      "end": "0x031C7D",
+      "byte_length": 76,
+      "en": "Chau, chau. (That's good. You[BR]won't be lonely from now on.)",
+      "status": "done"
+    },
+    {
+      "id": 1991,
+      "bank": "0C",
+      "start": "0x031C8A",
+      "end": "0x031CE7",
+      "byte_length": 94,
+      "en": "Akane's mom is switching to a[BR]different job so she can be[BR]with Akane, she says.",
+      "status": "done"
+    },
+    {
+      "id": 1992,
+      "bank": "0C",
+      "start": "0x031CEB",
+      "end": "0x031D0E",
+      "byte_length": 36,
+      "en": "So they're moving.",
+      "status": "done"
+    },
+    {
+      "id": 1993,
+      "bank": "0C",
+      "start": "0x031D12",
+      "end": "0x031D22",
+      "byte_length": 17,
+      "en": "So that's what happened.",
+      "status": "done"
+    },
+    {
+      "id": 1994,
+      "bank": "0C",
+      "start": "0x031D2C",
+      "end": "0x031D5B",
+      "byte_length": 48,
+      "en": "Big sister, will you take[BR]Chau-chan?",
+      "status": "done"
+    },
+    {
+      "id": 1995,
+      "bank": "0C",
+      "start": "0x031D64",
+      "end": "0x031D85",
+      "byte_length": 34,
+      "en": "Ah... yes. I'll take good care of[BR]him.",
+      "status": "done"
+    },
+    {
+      "id": 1996,
+      "bank": "0C",
+      "start": "0x031D8F",
+      "end": "0x031DCD",
+      "byte_length": 63,
+      "en": "Chau-chan said he wouldn't[BR]come to our new house, so...",
+      "status": "done"
+    },
+    {
+      "id": 1997,
+      "bank": "0C",
+      "start": "0x031DD0",
+      "end": "0x031E10",
+      "byte_length": 65,
+      "en": "Thank you. Chau-chan, be[BR]good friends with the big[BR]sister, okay?",
+      "status": "done"
+    },
+    {
+      "id": 1998,
+      "bank": "0C",
+      "start": "0x031E1A",
+      "end": "0x031E4D",
+      "byte_length": 52,
+      "en": "It will be all right. I'm sure[BR]they'll become good friends.",
+      "status": "done"
+    },
+    {
+      "id": 1999,
+      "bank": "0C",
+      "start": "0x031E57",
+      "end": "0x031E67",
+      "byte_length": 17,
+      "en": "Thank goodness...",
+      "status": "done"
+    },
+    {
+      "id": 2000,
+      "bank": "0C",
+      "start": "0x031E70",
+      "end": "0x031EC0",
+      "byte_length": 81,
+      "en": "If you get lonely, come see[BR]Kero... I mean, Chau-chan,[BR]anytime.",
+      "status": "done"
+    },
+    {
+      "id": 2001,
+      "bank": "0C",
+      "start": "0x031ECA",
+      "end": "0x031F06",
+      "byte_length": 61,
+      "en": "Okay. But from now on, I can[BR]always be with Mama.",
+      "status": "done"
+    },
+    {
+      "id": 2002,
+      "bank": "0C",
+      "start": "0x031F10",
+      "end": "0x031F22",
+      "byte_length": 19,
+      "en": "That's wonderful, isn't it.",
+      "status": "done"
+    },
+    {
+      "id": 2003,
+      "bank": "0C",
+      "start": "0x031F2C",
+      "end": "0x031F32",
+      "byte_length": 7,
+      "en": "Yeah!",
+      "status": "done"
+    },
+    {
+      "id": 2004,
+      "bank": "0C",
+      "start": "0x031F36",
+      "end": "0x031F52",
+      "byte_length": 29,
+      "en": "Mother: \"Akane-chaan.\"",
+      "status": "done"
+    },
+    {
+      "id": 2005,
+      "bank": "0C",
+      "start": "0x031F56",
+      "end": "0x031F86",
+      "byte_length": 49,
+      "en": "Coming! Well, bye-bye.[BR]Bye-bye, Chau-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2006,
+      "bank": "0C",
+      "start": "0x031F8D",
+      "end": "0x031F9F",
+      "byte_length": 19,
+      "en": "(Take care!)",
+      "status": "done"
+    },
+    {
+      "id": 2007,
+      "bank": "0C",
+      "start": "0x031FA8",
+      "end": "0x031FC0",
+      "byte_length": 25,
+      "en": "Come on, let's go home,[BR]Kero-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2008,
+      "bank": "0C",
+      "start": "0x031FC6",
+      "end": "0x032005",
+      "byte_length": 64,
+      "en": "...I haven't decided I'm goin'[BR]back to your place yet.",
+      "status": "done"
+    },
+    {
+      "id": 2009,
+      "bank": "0C",
+      "start": "0x03200F",
+      "end": "0x032034",
+      "byte_length": 38,
+      "en": "My. Was he still in a bad mood?",
+      "status": "done"
+    },
+    {
+      "id": 2010,
+      "bank": "0C",
+      "start": "0x032038",
+      "end": "0x032040",
+      "byte_length": 9,
+      "en": "That's right.",
+      "status": "done"
+    },
+    {
+      "id": 2011,
+      "bank": "0C",
+      "start": "0x032049",
+      "end": "0x032065",
+      "byte_length": 29,
+      "en": "Hehe, there, there.",
+      "status": "done"
+    },
+    {
+      "id": 2012,
+      "bank": "0C",
+      "start": "0x03207B",
+      "end": "0x032089",
+      "byte_length": 15,
+      "en": "This is...",
+      "status": "done"
+    },
+    {
+      "id": 2013,
+      "bank": "0C",
+      "start": "0x03208D",
+      "end": "0x0320BC",
+      "byte_length": 48,
+      "en": "Sakura: \"Well? Kero-chan's[BR]room.\"",
+      "status": "done"
+    },
+    {
+      "id": 2014,
+      "bank": "0C",
+      "start": "0x0320C2",
+      "end": "0x0320CE",
+      "byte_length": 13,
+      "en": "My room?",
+      "status": "done"
+    },
+    {
+      "id": 2015,
+      "bank": "0C",
+      "start": "0x0320DD",
+      "end": "0x032100",
+      "byte_length": 36,
+      "en": "I made it. Do you like it?",
+      "status": "done"
+    },
+    {
+      "id": 2016,
+      "bank": "0C",
+      "start": "0x032104",
+      "end": "0x032135",
+      "byte_length": 50,
+      "en": "...Ain't it a little too girly?",
+      "status": "done"
+    },
+    {
+      "id": 2017,
+      "bank": "0C",
+      "start": "0x03213E",
+      "end": "0x032144",
+      "byte_length": 7,
+      "en": "You don't like it?",
+      "status": "done"
+    },
+    {
+      "id": 2018,
+      "bank": "0C",
+      "start": "0x03214A",
+      "end": "0x032188",
+      "byte_length": 63,
+      "en": "Not at all. I actually like[BR]decorations like this.",
+      "status": "done"
+    },
+    {
+      "id": 2019,
+      "bank": "0C",
+      "start": "0x03218C",
+      "end": "0x032194",
+      "byte_length": 9,
+      "en": "Really?",
+      "status": "done"
+    },
+    {
+      "id": 2020,
+      "bank": "0C",
+      "start": "0x03219F",
+      "end": "0x0321E0",
+      "byte_length": 66,
+      "en": "Really. Look, this bed's got a[BR]nice color. Hop!",
+      "status": "done"
+    },
+    {
+      "id": 2021,
+      "bank": "0C",
+      "start": "0x0321ED",
+      "end": "0x0321F5",
+      "byte_length": 9,
+      "en": "Aah!",
+      "status": "done"
+    },
+    {
+      "id": 2022,
+      "bank": "0C",
+      "start": "0x0321FB",
+      "end": "0x032201",
+      "byte_length": 7,
+      "en": "Ah.",
+      "status": "done"
+    },
+    {
+      "id": 2023,
+      "bank": "0C",
+      "start": "0x032209",
+      "end": "0x032234",
+      "byte_length": 44,
+      "en": "You broke it... After I went to[BR]all the trouble of making it.",
+      "status": "done"
+    },
+    {
+      "id": 2024,
+      "bank": "0C",
+      "start": "0x032238",
+      "end": "0x03224E",
+      "byte_length": 23,
+      "en": "...I didn't do it on purpose.",
+      "status": "done"
+    },
+    {
+      "id": 2025,
+      "bank": "0C",
+      "start": "0x032252",
+      "end": "0x03227D",
+      "byte_length": 44,
+      "en": "But you didn't have to jump on[BR]it so roughly.",
+      "status": "done"
+    },
+    {
+      "id": 2026,
+      "bank": "0C",
+      "start": "0x032283",
+      "end": "0x0322BF",
+      "byte_length": 61,
+      "en": "That wasn't rough. Maybe ya[BR]just built it poorly?",
+      "status": "done"
+    },
+    {
+      "id": 2027,
+      "bank": "0C",
+      "start": "0x0322C7",
+      "end": "0x03230B",
+      "byte_length": 69,
+      "en": "How mean! You got fat,[BR]Kero-chan! Because you eat[BR]so much chocolate.",
+      "status": "done"
+    },
+    {
+      "id": 2028,
+      "bank": "0C",
+      "start": "0x03230F",
+      "end": "0x03233E",
+      "byte_length": 48,
+      "en": "I ain't fat. You're just clumsy,[BR]Sakura!",
+      "status": "done"
+    },
+    {
+      "id": 2029,
+      "bank": "0C",
+      "start": "0x032342",
+      "end": "0x03235B",
+      "byte_length": 26,
+      "en": "Kero-chan! You said it!",
+      "status": "done"
+    },
+    {
+      "id": 2030,
+      "bank": "0C",
+      "start": "0x03235F",
+      "end": "0x032373",
+      "byte_length": 21,
+      "en": "What, monster!",
+      "status": "done"
+    },
+    {
+      "id": 2031,
+      "bank": "0C",
+      "start": "0x032377",
+      "end": "0x0323CA",
+      "byte_length": 84,
+      "en": "You called me a monster again![BR]Kero-chan, you're the one[BR]whose eyes nobody can even[BR]find!",
+      "status": "done"
+    },
+    {
+      "id": 2032,
+      "bank": "0C",
+      "start": "0x0323CE",
+      "end": "0x032402",
+      "byte_length": 53,
+      "en": "What'd ya say!! You giant[BR]monster! Sakuranodon!",
+      "status": "done"
+    },
+    {
+      "id": 2033,
+      "bank": "0C",
+      "start": "0x03241E",
+      "end": "0x032454",
+      "byte_length": 55,
+      "en": "Kero-chan! We're going to the[BR]villa today, so get ready.",
+      "status": "done"
+    },
+    {
+      "id": 2034,
+      "bank": "0C",
+      "start": "0x03245A",
+      "end": "0x03246D",
+      "byte_length": 20,
+      "en": "What? All of a sudden.",
+      "status": "done"
+    },
+    {
+      "id": 2035,
+      "bank": "0C",
+      "start": "0x032470",
+      "end": "0x03249D",
+      "byte_length": 46,
+      "en": "Besides, Sakura, did we even[BR]have a villa?",
+      "status": "done"
+    },
+    {
+      "id": 2036,
+      "bank": "0C",
+      "start": "0x0324A1",
+      "end": "0x0324E6",
+      "byte_length": 70,
+      "en": "No. A professor at Dad's[BR]university is lending it to us,[BR]he said.",
+      "status": "done"
+    },
+    {
+      "id": 2037,
+      "bank": "0C",
+      "start": "0x0324EC",
+      "end": "0x0324F6",
+      "byte_length": 11,
+      "en": "I see.",
+      "status": "done"
+    },
+    {
+      "id": 2038,
+      "bank": "0C",
+      "start": "0x032511",
+      "end": "0x03251F",
+      "byte_length": 15,
+      "en": "Mgyuu!!!",
+      "status": "done"
+    },
+    {
+      "id": 2039,
+      "bank": "0C",
+      "start": "0x03252D",
+      "end": "0x032559",
+      "byte_length": 45,
+      "en": "Hey! Did ya forget I was in[BR]there!",
+      "status": "done"
+    },
+    {
+      "id": 2040,
+      "bank": "0C",
+      "start": "0x03255D",
+      "end": "0x032565",
+      "byte_length": 9,
+      "en": "Sorry!",
+      "status": "done"
+    },
+    {
+      "id": 2041,
+      "bank": "0C",
+      "start": "0x03256F",
+      "end": "0x03258F",
+      "byte_length": 33,
+      "en": "But it's a lovely room, isn't it!",
+      "status": "done"
+    },
+    {
+      "id": 2042,
+      "bank": "0C",
+      "start": "0x032595",
+      "end": "0x0325AD",
+      "byte_length": 25,
+      "en": "Oh, not bad at all.",
+      "status": "done"
+    },
+    {
+      "id": 2043,
+      "bank": "0C",
+      "start": "0x0325B1",
+      "end": "0x0325D6",
+      "byte_length": 38,
+      "en": "Right? I was so happy, I[BR]couldn't help it.",
+      "status": "done"
+    },
+    {
+      "id": 2044,
+      "bank": "0C",
+      "start": "0x0325DC",
+      "end": "0x032603",
+      "byte_length": 40,
+      "en": "Couldn't help almost squashing[BR]me flat, huh.",
+      "status": "done"
+    },
+    {
+      "id": 2045,
+      "bank": "0C",
+      "start": "0x03260D",
+      "end": "0x032625",
+      "byte_length": 25,
+      "en": "That's why I said I'm sorry.[BR]Okay?",
+      "status": "done"
+    },
+    {
+      "id": 2046,
+      "bank": "0C",
+      "start": "0x032629",
+      "end": "0x03264D",
+      "byte_length": 37,
+      "en": "Well. I'll let it slide. But in[BR]return,",
+      "status": "done"
+    },
+    {
+      "id": 2047,
+      "bank": "0C",
+      "start": "0x032651",
+      "end": "0x032686",
+      "byte_length": 54,
+      "en": "give me the dessert after[BR]dinner, my share too.",
+      "status": "done"
+    },
+    {
+      "id": 2048,
+      "bank": "0C",
+      "start": "0x03268A",
+      "end": "0x0326C6",
+      "byte_length": 61,
+      "en": "...Kero-chan, you're fine even[BR]without eating, aren't you?",
+      "status": "done"
+    },
+    {
+      "id": 2049,
+      "bank": "0C",
+      "start": "0x0326CA",
+      "end": "0x0326D2",
+      "byte_length": 9,
+      "en": "Well, yeah.",
+      "status": "done"
+    },
+    {
+      "id": 2050,
+      "bank": "0C",
+      "start": "0x0326D8",
+      "end": "0x0326F8",
+      "byte_length": 33,
+      "en": "Well, it's what ya call an[BR]indulgence.",
+      "status": "done"
+    },
+    {
+      "id": 2051,
+      "bank": "0C",
+      "start": "0x0326FC",
+      "end": "0x032725",
+      "byte_length": 42,
+      "en": "Does that mean you're a[BR]glutton?",
+      "status": "done"
+    },
+    {
+      "id": 2052,
+      "bank": "0C",
+      "start": "0x032729",
+      "end": "0x03273D",
+      "byte_length": 21,
+      "en": "Toya: \"Sakuraaa.\"",
+      "status": "done"
+    },
+    {
+      "id": 2053,
+      "bank": "0C",
+      "start": "0x032747",
+      "end": "0x032770",
+      "byte_length": 42,
+      "en": "Coming! Wait a moment,[BR]Kero-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2054,
+      "bank": "0C",
+      "start": "0x032780",
+      "end": "0x0327B5",
+      "byte_length": 54,
+      "en": "Sakura: \"Kero-chaan! Let's go[BR]out!\"",
+      "status": "done"
+    },
+    {
+      "id": 2055,
+      "bank": "0C",
+      "start": "0x0327BB",
+      "end": "0x0327C3",
+      "byte_length": 9,
+      "en": "Okay!",
+      "status": "done"
+    },
+    {
+      "id": 2056,
+      "bank": "0C",
+      "start": "0x0327CF",
+      "end": "0x032825",
+      "byte_length": 87,
+      "en": "Haa. I was in the bag for so[BR]long that the fresh air feels[BR]great.",
+      "status": "done"
+    },
+    {
+      "id": 2057,
+      "bank": "0C",
+      "start": "0x03282F",
+      "end": "0x032837",
+      "byte_length": 9,
+      "en": "Really!",
+      "status": "done"
+    },
+    {
+      "id": 2058,
+      "bank": "0C",
+      "start": "0x03283B",
+      "end": "0x032853",
+      "byte_length": 25,
+      "en": "???: \"Young lady.\"",
+      "status": "done"
+    },
+    {
+      "id": 2059,
+      "bank": "0C",
+      "start": "0x03285D",
+      "end": "0x032863",
+      "byte_length": 7,
+      "en": "Hooee?",
+      "status": "done"
+    },
+    {
+      "id": 2060,
+      "bank": "0C",
+      "start": "0x032867",
+      "end": "0x03287D",
+      "byte_length": 23,
+      "en": "???: \"Over here.\"",
+      "status": "done"
+    },
+    {
+      "id": 2061,
+      "bank": "0C",
+      "start": "0x032881",
+      "end": "0x032887",
+      "byte_length": 7,
+      "en": "Hooee?",
+      "status": "done"
+    },
+    {
+      "id": 2062,
+      "bank": "0C",
+      "start": "0x032891",
+      "end": "0x0328B6",
+      "byte_length": 38,
+      "en": "What a cute young lady. Are[BR]you lost?",
+      "status": "done"
+    },
+    {
+      "id": 2063,
+      "bank": "0C",
+      "start": "0x0328C0",
+      "end": "0x0328DB",
+      "byte_length": 28,
+      "en": "No. I'm just out for a little[BR]walk.",
+      "status": "done"
+    },
+    {
+      "id": 2064,
+      "bank": "0C",
+      "start": "0x0328E5",
+      "end": "0x0328EF",
+      "byte_length": 11,
+      "en": "From where?",
+      "status": "done"
+    },
+    {
+      "id": 2065,
+      "bank": "0C",
+      "start": "0x0328F9",
+      "end": "0x032911",
+      "byte_length": 25,
+      "en": "From that villa over there.",
+      "status": "done"
+    },
+    {
+      "id": 2066,
+      "bank": "0C",
+      "start": "0x03291B",
+      "end": "0x032951",
+      "byte_length": 55,
+      "en": "Was there a child about your[BR]age staying there?",
+      "status": "done"
+    },
+    {
+      "id": 2067,
+      "bank": "0C",
+      "start": "0x03295B",
+      "end": "0x03297E",
+      "byte_length": 36,
+      "en": "We're borrowing it. For our[BR]vacation.",
+      "status": "done"
+    },
+    {
+      "id": 2068,
+      "bank": "0C",
+      "start": "0x032988",
+      "end": "0x03299E",
+      "byte_length": 23,
+      "en": "Oh, is that so.",
+      "status": "done"
+    },
+    {
+      "id": 2069,
+      "bank": "0C",
+      "start": "0x0329A8",
+      "end": "0x0329BE",
+      "byte_length": 23,
+      "en": "Are you in a hurry to get[BR]somewhere?",
+      "status": "done"
+    },
+    {
+      "id": 2070,
+      "bank": "0C",
+      "start": "0x0329CB",
+      "end": "0x0329E9",
+      "byte_length": 31,
+      "en": "How about having some tea[BR]together?",
+      "status": "done"
+    },
+    {
+      "id": 2071,
+      "bank": "0C",
+      "start": "0x0329F3",
+      "end": "0x0329F9",
+      "byte_length": 7,
+      "en": "Yes.",
+      "status": "done"
+    },
+    {
+      "id": 2072,
+      "bank": "0C",
+      "start": "0x032A10",
+      "end": "0x032A33",
+      "byte_length": 36,
+      "en": "I'll try calling Tomoyo-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2073,
+      "bank": "0C",
+      "start": "0x032A3A",
+      "end": "0x032A5A",
+      "byte_length": 33,
+      "en": "Ah! Tomoyo-chan. It's Sakura.",
+      "status": "done"
+    },
+    {
+      "id": 2074,
+      "bank": "0C",
+      "start": "0x032A60",
+      "end": "0x032A72",
+      "byte_length": 19,
+      "en": "I'm here too!",
+      "status": "done"
+    },
+    {
+      "id": 2075,
+      "bank": "0C",
+      "start": "0x032A79",
+      "end": "0x032AD7",
+      "byte_length": 95,
+      "en": "Yeah! It's a really beautiful[BR]place! I wish you could have[BR]come along too, Tomoyo-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2076,
+      "bank": "0C",
+      "start": "0x032ADE",
+      "end": "0x032B10",
+      "byte_length": 51,
+      "en": "Nearby, there's a really big[BR]villa.",
+      "status": "done"
+    },
+    {
+      "id": 2077,
+      "bank": "0C",
+      "start": "0x032B14",
+      "end": "0x032B57",
+      "byte_length": 68,
+      "en": "There's an old man living[BR]there, and he invited me over[BR]for tea today.",
+      "status": "done"
+    },
+    {
+      "id": 2078,
+      "bank": "0C",
+      "start": "0x032B62",
+      "end": "0x032B90",
+      "byte_length": 47,
+      "en": "Yeah! He told me to come[BR]again tomorrow.",
+      "status": "done"
+    },
+    {
+      "id": 2079,
+      "bank": "0C",
+      "start": "0x032B97",
+      "end": "0x032BC0",
+      "byte_length": 42,
+      "en": "Yeah. Dad said it was okay,[BR]too.",
+      "status": "done"
+    },
+    {
+      "id": 2080,
+      "bank": "0C",
+      "start": "0x032BC7",
+      "end": "0x032BE9",
+      "byte_length": 35,
+      "en": "Yeah. Bye then. Good night.",
+      "status": "done"
+    },
+    {
+      "id": 2081,
+      "bank": "0C",
+      "start": "0x032BF2",
+      "end": "0x032C1B",
+      "byte_length": 42,
+      "en": "Are ya goin' to that old man's[BR]place tomorrow too?",
+      "status": "done"
+    },
+    {
+      "id": 2082,
+      "bank": "0C",
+      "start": "0x032C1F",
+      "end": "0x032C32",
+      "byte_length": 20,
+      "en": "Yeah. I'll go.",
+      "status": "done"
+    },
+    {
+      "id": 2083,
+      "bank": "0C",
+      "start": "0x032C36",
+      "end": "0x032C56",
+      "byte_length": 33,
+      "en": "Don't forget some sweets for[BR]me, too.",
+      "status": "done"
+    },
+    {
+      "id": 2084,
+      "bank": "0C",
+      "start": "0x032C5E",
+      "end": "0x032C87",
+      "byte_length": 42,
+      "en": "See, Kero-chan, you really are[BR]a glutton.",
+      "status": "done"
+    },
+    {
+      "id": 2085,
+      "bank": "0C",
+      "start": "0x032C8B",
+      "end": "0x032C9D",
+      "byte_length": 19,
+      "en": "I'm turnin' out the light.",
+      "status": "done"
+    },
+    {
+      "id": 2086,
+      "bank": "0C",
+      "start": "0x032CA5",
+      "end": "0x032CAD",
+      "byte_length": 9,
+      "en": "Okay.",
+      "status": "done"
+    },
+    {
+      "id": 2087,
+      "bank": "0C",
+      "start": "0x032CB9",
+      "end": "0x032CD6",
+      "byte_length": 30,
+      "en": "Good night. Sweet dreams.",
+      "status": "done"
+    },
+    {
+      "id": 2088,
+      "bank": "0C",
+      "start": "0x032CDA",
+      "end": "0x032CEE",
+      "byte_length": 21,
+      "en": "Sakura: \"Good night.\"",
+      "status": "done"
+    },
+    {
+      "id": 2089,
+      "bank": "0C",
+      "start": "0x032CF2",
+      "end": "0x032D10",
+      "byte_length": 31,
+      "en": "Hope the weather's nice[BR]tomorrow, too.",
+      "status": "done"
+    },
+    {
+      "id": 2090,
+      "bank": "0C",
+      "start": "0x032D26",
+      "end": "0x032D3D",
+      "byte_length": 24,
+      "en": "Good morning! Kero-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2091,
+      "bank": "0C",
+      "start": "0x032D43",
+      "end": "0x032D51",
+      "byte_length": 15,
+      "en": "Mornin'.",
+      "status": "done"
+    },
+    {
+      "id": 2092,
+      "bank": "0C",
+      "start": "0x032D57",
+      "end": "0x032D73",
+      "byte_length": 29,
+      "en": "Still, it's a strange thing.",
+      "status": "done"
+    },
+    {
+      "id": 2093,
+      "bank": "0C",
+      "start": "0x032D7C",
+      "end": "0x032D84",
+      "byte_length": 9,
+      "en": "What is?",
+      "status": "done"
+    },
+    {
+      "id": 2094,
+      "bank": "0C",
+      "start": "0x032D88",
+      "end": "0x032DD0",
+      "byte_length": 73,
+      "en": "Why can ya wake up early on[BR]days off, but oversleep on[BR]school days?",
+      "status": "done"
+    },
+    {
+      "id": 2095,
+      "bank": "0C",
+      "start": "0x032DD9",
+      "end": "0x032E04",
+      "byte_length": 44,
+      "en": "I-it's fine! Well then, I'm off.",
+      "status": "done"
+    },
+    {
+      "id": 2096,
+      "bank": "0C",
+      "start": "0x032E14",
+      "end": "0x032E2A",
+      "byte_length": 23,
+      "en": "Sakura: \"Kero-chan!\"",
+      "status": "done"
+    },
+    {
+      "id": 2097,
+      "bank": "0C",
+      "start": "0x032E30",
+      "end": "0x032E4D",
+      "byte_length": 30,
+      "en": "Uwah!! Ahh! You startled me!",
+      "status": "done"
+    },
+    {
+      "id": 2098,
+      "bank": "0C",
+      "start": "0x032E59",
+      "end": "0x032E7C",
+      "byte_length": 36,
+      "en": "What's with that outfit? Did[BR]Tomoyo dress ya up?",
+      "status": "done"
+    },
+    {
+      "id": 2099,
+      "bank": "0C",
+      "start": "0x032E84",
+      "end": "0x032EA9",
+      "byte_length": 38,
+      "en": "No. The old man gave it to me.",
+      "status": "done"
+    },
+    {
+      "id": 2100,
+      "bank": "0C",
+      "start": "0x032EAD",
+      "end": "0x032EC9",
+      "byte_length": 29,
+      "en": "What a kind old man.",
+      "status": "done"
+    },
+    {
+      "id": 2101,
+      "bank": "0C",
+      "start": "0x032ECD",
+      "end": "0x032F09",
+      "byte_length": 61,
+      "en": "I want to thank him somehow.[BR]Hey, is there anything I can[BR]do?",
+      "status": "done"
+    },
+    {
+      "id": 2102,
+      "bank": "0C",
+      "start": "0x032F0F",
+      "end": "0x032F6D",
+      "byte_length": 95,
+      "en": "Hmm. If he owns a villa that[BR]huge, givin' him somethin'[BR]wouldn't mean much, would it.",
+      "status": "done"
+    },
+    {
+      "id": 2103,
+      "bank": "0C",
+      "start": "0x032F71",
+      "end": "0x032FA7",
+      "byte_length": 55,
+      "en": "Don't ya know anythin' the old[BR]man might like?",
+      "status": "done"
+    },
+    {
+      "id": 2104,
+      "bank": "0C",
+      "start": "0x032FAF",
+      "end": "0x032FD1",
+      "byte_length": 35,
+      "en": "Ah! A rainbow! There was a[BR]painting of a rainbow.",
+      "status": "done"
+    },
+    {
+      "id": 2105,
+      "bank": "0C",
+      "start": "0x032FD5",
+      "end": "0x032FE1",
+      "byte_length": 13,
+      "en": "A rainbow...",
+      "status": "done"
+    },
+    {
+      "id": 2106,
+      "bank": "0C",
+      "start": "0x032FE7",
+      "end": "0x032FFC",
+      "byte_length": 22,
+      "en": "Ah! If that's the case!",
+      "status": "done"
+    },
+    {
+      "id": 2107,
+      "bank": "0C",
+      "start": "0x033014",
+      "end": "0x033022",
+      "byte_length": 15,
+      "en": "Sakura-chan.",
+      "status": "done"
+    },
+    {
+      "id": 2108,
+      "bank": "0C",
+      "start": "0x03302B",
+      "end": "0x03305D",
+      "byte_length": 51,
+      "en": "Um, I'm going home today...[BR]So...",
+      "status": "done"
+    },
+    {
+      "id": 2109,
+      "bank": "0C",
+      "start": "0x033067",
+      "end": "0x03307B",
+      "byte_length": 21,
+      "en": "That's a shame.",
+      "status": "done"
+    },
+    {
+      "id": 2110,
+      "bank": "0C",
+      "start": "0x033084",
+      "end": "0x0330A0",
+      "byte_length": 29,
+      "en": "I had a wonderful time.",
+      "status": "done"
+    },
+    {
+      "id": 2111,
+      "bank": "0C",
+      "start": "0x0330AA",
+      "end": "0x0330B8",
+      "byte_length": 15,
+      "en": "So did I.",
+      "status": "done"
+    },
+    {
+      "id": 2112,
+      "bank": "0C",
+      "start": "0x0330C1",
+      "end": "0x03310D",
+      "byte_length": 77,
+      "en": "Um, could you go to your[BR]grandchild's room for a little[BR]while now?",
+      "status": "done"
+    },
+    {
+      "id": 2113,
+      "bank": "0C",
+      "start": "0x033111",
+      "end": "0x03313A",
+      "byte_length": 42,
+      "en": "I'd like you to look outside[BR]from the veranda.",
+      "status": "done"
+    },
+    {
+      "id": 2114,
+      "bank": "0C",
+      "start": "0x033144",
+      "end": "0x03315E",
+      "byte_length": 27,
+      "en": "Well, I don't mind, but...",
+      "status": "done"
+    },
+    {
+      "id": 2115,
+      "bank": "0C",
+      "start": "0x033167",
+      "end": "0x0331DF",
+      "byte_length": 121,
+      "en": "I think your grandchild must[BR]have gone to the same[BR]beautiful place in the sky as[BR]my mother.",
+      "status": "done"
+    },
+    {
+      "id": 2116,
+      "bank": "0C",
+      "start": "0x0331EB",
+      "end": "0x033274",
+      "byte_length": 138,
+      "en": "Big Brother told me. Mom was[BR]so happy that she got to[BR]marry Dad, so she must be in[BR]a very beautiful place.",
+      "status": "done"
+    },
+    {
+      "id": 2117,
+      "bank": "0C",
+      "start": "0x033278",
+      "end": "0x0332D4",
+      "byte_length": 93,
+      "en": "So I think your grandchild is in[BR]a really, really beautiful place[BR]too.",
+      "status": "done"
+    },
+    {
+      "id": 2118,
+      "bank": "0C",
+      "start": "0x0332DE",
+      "end": "0x0332EE",
+      "byte_length": 17,
+      "en": "...I suppose so.",
+      "status": "done"
+    },
+    {
+      "id": 2119,
+      "bank": "0C",
+      "start": "0x0332F7",
+      "end": "0x033315",
+      "byte_length": 31,
+      "en": "Please stay out on the[BR]veranda!",
+      "status": "done"
+    },
+    {
+      "id": 2120,
+      "bank": "0C",
+      "start": "0x033328",
+      "end": "0x033351",
+      "byte_length": 42,
+      "en": "All right, we should be fine[BR]here.",
+      "status": "done"
+    },
+    {
+      "id": 2121,
+      "bank": "0C",
+      "start": "0x03335A",
+      "end": "0x033364",
+      "byte_length": 11,
+      "en": "Release!",
+      "status": "done"
+    },
+    {
+      "id": 2122,
+      "bank": "0C",
+      "start": "0x033369",
+      "end": "0x033371",
+      "byte_length": 9,
+      "en": "Rain!",
+      "status": "done"
+    },
+    {
+      "id": 2123,
+      "bank": "0C",
+      "start": "0x03337F",
+      "end": "0x0333B0",
+      "byte_length": 50,
+      "en": "Masaki: \"Oh. So this is what[BR]you wanted to show me.\"",
+      "status": "done"
+    },
+    {
+      "id": 2124,
+      "bank": "0C",
+      "start": "0x0333B4",
+      "end": "0x0333CA",
+      "byte_length": 23,
+      "en": "Sonomi: \"Grandfather.\"",
+      "status": "done"
+    },
+    {
+      "id": 2125,
+      "bank": "0C",
+      "start": "0x0333CE",
+      "end": "0x033418",
+      "byte_length": 75,
+      "en": "Masaki: \"Sonomi-san. I'm sorry[BR]for making you go along with[BR]this.\"",
+      "status": "done"
+    },
+    {
+      "id": 2126,
+      "bank": "0C",
+      "start": "0x03341C",
+      "end": "0x033457",
+      "byte_length": 60,
+      "en": "Sonomi: \"It was fun, just like[BR]a game of hide-and-seek.\"",
+      "status": "done"
+    },
+    {
+      "id": 2127,
+      "bank": "0C",
+      "start": "0x03345B",
+      "end": "0x0334CA",
+      "byte_length": 112,
+      "en": "Sonomi: \"Making tea and[BR]preparing sweets without[BR]Sakura-chan finding out.\"",
+      "status": "done"
+    },
+    {
+      "id": 2128,
+      "bank": "0C",
+      "start": "0x0334CE",
+      "end": "0x033539",
+      "byte_length": 108,
+      "en": "Masaki: \"She looked so happy,[BR]my great-granddaughter. I'm[BR]truly glad I was able to meet[BR]her.\"",
+      "status": "done"
+    },
+    {
+      "id": 2129,
+      "bank": "0C",
+      "start": "0x03353D",
+      "end": "0x03357A",
+      "byte_length": 62,
+      "en": "Masaki: \"Fujitaka Kinomoto[BR]seems to be a fine man.\"",
+      "status": "done"
+    },
+    {
+      "id": 2130,
+      "bank": "0C",
+      "start": "0x03357E",
+      "end": "0x0335B5",
+      "byte_length": 56,
+      "en": "Sonomi: \"He is the man[BR]Nadeshiko chose, after all.\"",
+      "status": "done"
+    },
+    {
+      "id": 2131,
+      "bank": "0C",
+      "start": "0x0335CD",
+      "end": "0x03362A",
+      "byte_length": 94,
+      "en": "By now, Sakura's probably[BR]swimmin' her heart out in the[BR]sea. She said it was one night,[BR]two days.",
+      "status": "done"
+    },
+    {
+      "id": 2132,
+      "bank": "0C",
+      "start": "0x033630",
+      "end": "0x033672",
+      "byte_length": 67,
+      "en": "Well, of course, I couldn't[BR]exactly tag along on a seaside[BR]school trip.",
+      "status": "done"
+    },
+    {
+      "id": 2133,
+      "bank": "0C",
+      "start": "0x033675",
+      "end": "0x033698",
+      "byte_length": 36,
+      "en": "I wanted to go to the sea too!",
+      "status": "done"
+    },
+    {
+      "id": 2134,
+      "bank": "0C",
+      "start": "0x0336A9",
+      "end": "0x0336CF",
+      "byte_length": 39,
+      "en": "Kero-chan. Hey, look, look.[BR]See?",
+      "status": "done"
+    },
+    {
+      "id": 2135,
+      "bank": "0C",
+      "start": "0x0336DB",
+      "end": "0x033725",
+      "byte_length": 75,
+      "en": "Kero: \"Oh! That's Erase, ain't[BR]it. Well done, Sakura.\"",
+      "status": "done"
+    },
+    {
+      "id": 2136,
+      "bank": "0C",
+      "start": "0x033729",
+      "end": "0x033739",
+      "byte_length": 17,
+      "en": "Sakura: \"Yeah.\"",
+      "status": "done"
+    },
+    {
+      "id": 2137,
+      "bank": "0C",
+      "start": "0x033744",
+      "end": "0x033754",
+      "byte_length": 17,
+      "en": "So, where's my souvenir?",
+      "status": "done"
+    },
+    {
+      "id": 2138,
+      "bank": "0C",
+      "start": "0x03375D",
+      "end": "0x033772",
+      "byte_length": 22,
+      "en": "Huh? There isn't one.",
+      "status": "done"
+    },
+    {
+      "id": 2139,
+      "bank": "0C",
+      "start": "0x033778",
+      "end": "0x033790",
+      "byte_length": 25,
+      "en": "Whaaaaaat?!!!",
+      "status": "done"
+    },
+    {
+      "id": 2140,
+      "bank": "0C",
+      "start": "0x0337A4",
+      "end": "0x0337DB",
+      "byte_length": 56,
+      "en": "She sure does sleep a lot.[BR]Maybe I should wake her up[BR]soon.",
+      "status": "done"
+    },
+    {
+      "id": 2141,
+      "bank": "0C",
+      "start": "0x0337E1",
+      "end": "0x0337F9",
+      "byte_length": 25,
+      "en": "Sakura: \"Surely...\"",
+      "status": "done"
+    },
+    {
+      "id": 2142,
+      "bank": "0C",
+      "start": "0x0337FD",
+      "end": "0x033813",
+      "byte_length": 23,
+      "en": "Kero: \"...Sakura.\"",
+      "status": "done"
+    },
+    {
+      "id": 2143,
+      "bank": "0C",
+      "start": "0x033824",
+      "end": "0x033830",
+      "byte_length": 13,
+      "en": "Hooeeee!!",
+      "status": "done"
+    },
+    {
+      "id": 2144,
+      "bank": "0C",
+      "start": "0x033836",
+      "end": "0x033861",
+      "byte_length": 44,
+      "en": "What's with that scream when[BR]ya see my face?",
+      "status": "done"
+    },
+    {
+      "id": 2145,
+      "bank": "0C",
+      "start": "0x03386B",
+      "end": "0x033889",
+      "byte_length": 31,
+      "en": "You were suddenly right up in[BR]my face!",
+      "status": "done"
+    },
+    {
+      "id": 2146,
+      "bank": "0C",
+      "start": "0x03388F",
+      "end": "0x0338F0",
+      "byte_length": 98,
+      "en": "I was just thinkin' I'd wake ya[BR]up, since ya shouldn't keep[BR]nappin' just 'cause it's a[BR]holiday!",
+      "status": "done"
+    },
+    {
+      "id": 2147,
+      "bank": "0C",
+      "start": "0x0338F6",
+      "end": "0x03390C",
+      "byte_length": 23,
+      "en": "So, what's this \"surely\"?",
+      "status": "done"
+    },
+    {
+      "id": 2148,
+      "bank": "0C",
+      "start": "0x033914",
+      "end": "0x033924",
+      "byte_length": 17,
+      "en": ".........",
+      "status": "done"
+    },
+    {
+      "id": 2149,
+      "bank": "0C",
+      "start": "0x03392A",
+      "end": "0x03393A",
+      "byte_length": 17,
+      "en": "I forgot.",
+      "status": "done"
+    },
+    {
+      "id": 2150,
+      "bank": "0C",
+      "start": "0x033942",
+      "end": "0x033986",
+      "byte_length": 69,
+      "en": "Well, I was so surprised that I[BR]forgot what it was about.",
+      "status": "done"
+    },
+    {
+      "id": 2151,
+      "bank": "0C",
+      "start": "0x03398C",
+      "end": "0x0339B7",
+      "byte_length": 44,
+      "en": "Hey, hey. Dreams are[BR]important, y'know.",
+      "status": "done"
+    },
+    {
+      "id": 2152,
+      "bank": "0C",
+      "start": "0x0339BB",
+      "end": "0x033A25",
+      "byte_length": 107,
+      "en": "Especially the dreams of[BR]people with power are very[BR]likely to be premonitions. Ya[BR]gotta remember 'em properly.",
+      "status": "done"
+    },
+    {
+      "id": 2153,
+      "bank": "0C",
+      "start": "0x033A2D",
+      "end": "0x033A35",
+      "byte_length": 9,
+      "en": "Okay.",
+      "status": "done"
+    },
+    {
+      "id": 2154,
+      "bank": "0C",
+      "start": "0x033A39",
+      "end": "0x033A5A",
+      "byte_length": 34,
+      "en": "It's getting a little cooler,[BR]isn't it.",
+      "status": "done"
+    },
+    {
+      "id": 2155,
+      "bank": "0C",
+      "start": "0x033A5E",
+      "end": "0x033A8E",
+      "byte_length": 49,
+      "en": "Summer vacation's almost[BR]over, huh. .....So.",
+      "status": "done"
+    },
+    {
+      "id": 2156,
+      "bank": "0C",
+      "start": "0x033A98",
+      "end": "0x033AC1",
+      "byte_length": 42,
+      "en": "Did ya finish your summer[BR]homework?",
+      "status": "done"
+    },
+    {
+      "id": 2157,
+      "bank": "0C",
+      "start": "0x033AC5",
+      "end": "0x033AD9",
+      "byte_length": 21,
+      "en": "...........",
+      "status": "done"
+    },
+    {
+      "id": 2158,
+      "bank": "0C",
+      "start": "0x033ADD",
+      "end": "0x033AF1",
+      "byte_length": 21,
+      "en": "...........",
+      "status": "done"
+    },
+    {
+      "id": 2159,
+      "bank": "0C",
+      "start": "0x033AFC",
+      "end": "0x033B3E",
+      "byte_length": 67,
+      "en": "Today I'm on dinner duty![BR]What should I make?",
+      "status": "done"
+    },
+    {
+      "id": 2160,
+      "bank": "0C",
+      "start": "0x033B45",
+      "end": "0x033B7F",
+      "byte_length": 59,
+      "en": "...She's gonna go through hell[BR]on the last day of summer[BR]vacation.",
+      "status": "done"
+    },
+    {
+      "id": 2161,
+      "bank": "0C",
+      "start": "0x033B91",
+      "end": "0x033BBD",
+      "byte_length": 45,
+      "en": "Hmm. There's cabbage, and[BR]there's flour...",
+      "status": "done"
+    },
+    {
+      "id": 2162,
+      "bank": "0C",
+      "start": "0x033BC5",
+      "end": "0x033BCB",
+      "byte_length": 7,
+      "en": "All right!",
+      "status": "done"
+    },
+    {
+      "id": 2163,
+      "bank": "0C",
+      "start": "0x033BCF",
+      "end": "0x033BEF",
+      "byte_length": 33,
+      "en": "Today, I'll make okonomiyaki!",
+      "status": "done"
+    },
+    {
+      "id": 2164,
+      "bank": "0C",
+      "start": "0x033BF5",
+      "end": "0x033C18",
+      "byte_length": 36,
+      "en": "Yay! I love okonomiyaki!",
+      "status": "done"
+    },
+    {
+      "id": 2165,
+      "bank": "0C",
+      "start": "0x033C1C",
+      "end": "0x033C3A",
+      "byte_length": 31,
+      "en": "Well, I'll go shopping!",
+      "status": "done"
+    },
+    {
+      "id": 2166,
+      "bank": "0C",
+      "start": "0x033C44",
+      "end": "0x033C77",
+      "byte_length": 52,
+      "en": "If it's okonomiyaki, make mine[BR]a modan-yaki!",
+      "status": "done"
+    },
+    {
+      "id": 2167,
+      "bank": "0C",
+      "start": "0x033C7B",
+      "end": "0x033CA6",
+      "byte_length": 44,
+      "en": "Okay. The one on top of[BR]noodles, right?",
+      "status": "done"
+    },
+    {
+      "id": 2168,
+      "bank": "0C",
+      "start": "0x033CAA",
+      "end": "0x033CBE",
+      "byte_length": 21,
+      "en": "Ahh, modan-yaki~.",
+      "status": "done"
+    },
+    {
+      "id": 2169,
+      "bank": "0C",
+      "start": "0x033CC2",
+      "end": "0x033CD0",
+      "byte_length": 15,
+      "en": "I'm off!",
+      "status": "done"
+    },
+    {
+      "id": 2170,
+      "bank": "0C",
+      "start": "0x033CD4",
+      "end": "0x033CFB",
+      "byte_length": 40,
+      "en": "Be careful! And don't forget[BR]the noodles!",
+      "status": "done"
+    },
+    {
+      "id": 2171,
+      "bank": "0C",
+      "start": "0x033CFF",
+      "end": "0x033D07",
+      "byte_length": 9,
+      "en": "Okay!",
+      "status": "done"
+    },
+    {
+      "id": 2172,
+      "bank": "0C",
+      "start": "0x033D17",
+      "end": "0x033D2D",
+      "byte_length": 23,
+      "en": "Sorry to keep you waiting,[BR]Kero-chan!",
+      "status": "done"
+    },
+    {
+      "id": 2173,
+      "bank": "0C",
+      "start": "0x033D33",
+      "end": "0x033D5F",
+      "byte_length": 45,
+      "en": "Yay. Yep, okonomiyaki is best[BR]as modan-yaki.",
+      "status": "done"
+    },
+    {
+      "id": 2174,
+      "bank": "0C",
+      "start": "0x033D64",
+      "end": "0x033DA3",
+      "byte_length": 64,
+      "en": "Sakura: \"Maybe I'll go with[BR]this one. Maybe I'll go with[BR]this one.\"",
+      "status": "done"
+    },
+    {
+      "id": 2175,
+      "bank": "0C",
+      "start": "0x033DA9",
+      "end": "0x033DB7",
+      "byte_length": 15,
+      "en": "Are ya goin' out?",
+      "status": "done"
+    },
+    {
+      "id": 2176,
+      "bank": "0C",
+      "start": "0x033DBF",
+      "end": "0x033DD3",
+      "byte_length": 21,
+      "en": "There's a festival!",
+      "status": "done"
+    },
+    {
+      "id": 2177,
+      "bank": "0C",
+      "start": "0x033DD9",
+      "end": "0x033E18",
+      "byte_length": 64,
+      "en": "Oh! That's nice. Be absolutely,[BR]positively sure to buy me a[BR]souvenir!",
+      "status": "done"
+    },
+    {
+      "id": 2178,
+      "bank": "0C",
+      "start": "0x033E20",
+      "end": "0x033E2A",
+      "byte_length": 11,
+      "en": "O-okay.",
+      "status": "done"
+    },
+    {
+      "id": 2179,
+      "bank": "0C",
+      "start": "0x033E34",
+      "end": "0x033E44",
+      "byte_length": 17,
+      "en": "I'm off!",
+      "status": "done"
+    },
+    {
+      "id": 2180,
+      "bank": "0C",
+      "start": "0x033E55",
+      "end": "0x033E61",
+      "byte_length": 13,
+      "en": "C'mon, hand it over.",
+      "status": "done"
+    },
+    {
+      "id": 2181,
+      "bank": "0C",
+      "start": "0x033E69",
+      "end": "0x033E71",
+      "byte_length": 9,
+      "en": "Hand what over?",
+      "status": "done"
+    },
+    {
+      "id": 2182,
+      "bank": "0C",
+      "start": "0x033E75",
+      "end": "0x033E9A",
+      "byte_length": 38,
+      "en": "What? The s-o-u-v-e-n-i-r, of[BR]course.",
+      "status": "done"
+    },
+    {
+      "id": 2183,
+      "bank": "0C",
+      "start": "0x033EA2",
+      "end": "0x033EBB",
+      "byte_length": 26,
+      "en": "Aaaaaah! I forgot!",
+      "status": "done"
+    },
+    {
+      "id": 2184,
+      "bank": "0C",
+      "start": "0x033EC4",
+      "end": "0x033ED4",
+      "byte_length": 17,
+      "en": "Whaaaaaat!",
+      "status": "done"
+    },
+    {
+      "id": 2185,
+      "bank": "0C",
+      "start": "0x033EDD",
+      "end": "0x033F0A",
+      "byte_length": 46,
+      "en": "Sakura: \"Today was a good[BR]day.\"",
+      "status": "done"
+    }
+  ]
+}

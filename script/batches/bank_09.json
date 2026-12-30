@@ -1,0 +1,2437 @@
+{
+  "bank": "09",
+  "format": "en: printable ASCII; [BR] = line break (C2). A trailing [BR] is optional (the builder always ends the string with C2 FB <return>). status: todo|draft|done.",
+  "count": 270,
+  "entries": [
+    {
+      "id": 871,
+      "bank": "09",
+      "start": "0x02406F",
+      "end": "0x024085",
+      "byte_length": 23,
+      "en": "Start Episode 2?",
+      "status": "done"
+    },
+    {
+      "id": 872,
+      "bank": "09",
+      "start": "0x024091",
+      "end": "0x0240A7",
+      "byte_length": 23,
+      "en": "Start Episode 3?",
+      "status": "done"
+    },
+    {
+      "id": 873,
+      "bank": "09",
+      "start": "0x0240AF",
+      "end": "0x0240C5",
+      "byte_length": 23,
+      "en": "Start Episode 4?",
+      "status": "done"
+    },
+    {
+      "id": 874,
+      "bank": "09",
+      "start": "0x0240D1",
+      "end": "0x0240E7",
+      "byte_length": 23,
+      "en": "Start Episode 5?",
+      "status": "done"
+    },
+    {
+      "id": 875,
+      "bank": "09",
+      "start": "0x0240F1",
+      "end": "0x024107",
+      "byte_length": 23,
+      "en": "Start Episode 6?",
+      "status": "done"
+    },
+    {
+      "id": 876,
+      "bank": "09",
+      "start": "0x02410F",
+      "end": "0x024125",
+      "byte_length": 23,
+      "en": "Start Episode 7?",
+      "status": "done"
+    },
+    {
+      "id": 877,
+      "bank": "09",
+      "start": "0x02412D",
+      "end": "0x024143",
+      "byte_length": 23,
+      "en": "Start Episode 8?",
+      "status": "done"
+    },
+    {
+      "id": 878,
+      "bank": "09",
+      "start": "0x02414D",
+      "end": "0x024163",
+      "byte_length": 23,
+      "en": "Start Episode 9?",
+      "status": "done"
+    },
+    {
+      "id": 879,
+      "bank": "09",
+      "start": "0x02416B",
+      "end": "0x024183",
+      "byte_length": 25,
+      "en": "Start Episode 10?",
+      "status": "done"
+    },
+    {
+      "id": 880,
+      "bank": "09",
+      "start": "0x02418B",
+      "end": "0x0241A3",
+      "byte_length": 25,
+      "en": "Start Episode 11?",
+      "status": "done"
+    },
+    {
+      "id": 881,
+      "bank": "09",
+      "start": "0x0241AB",
+      "end": "0x0241C3",
+      "byte_length": 25,
+      "en": "Start Episode 12?",
+      "status": "done"
+    },
+    {
+      "id": 882,
+      "bank": "09",
+      "start": "0x0241CB",
+      "end": "0x0241E3",
+      "byte_length": 25,
+      "en": "Start Episode 13?",
+      "status": "done"
+    },
+    {
+      "id": 883,
+      "bank": "09",
+      "start": "0x0241ED",
+      "end": "0x024205",
+      "byte_length": 25,
+      "en": "Start Episode 14?",
+      "status": "done"
+    },
+    {
+      "id": 884,
+      "bank": "09",
+      "start": "0x02420D",
+      "end": "0x024225",
+      "byte_length": 25,
+      "en": "Start Episode 15?",
+      "status": "done"
+    },
+    {
+      "id": 885,
+      "bank": "09",
+      "start": "0x02422F",
+      "end": "0x024247",
+      "byte_length": 25,
+      "en": "Start Episode 16?",
+      "status": "done"
+    },
+    {
+      "id": 886,
+      "bank": "09",
+      "start": "0x02424F",
+      "end": "0x024267",
+      "byte_length": 25,
+      "en": "Start Episode 17?",
+      "status": "done"
+    },
+    {
+      "id": 887,
+      "bank": "09",
+      "start": "0x02426F",
+      "end": "0x024287",
+      "byte_length": 25,
+      "en": "Start Episode 18?",
+      "status": "done"
+    },
+    {
+      "id": 888,
+      "bank": "09",
+      "start": "0x02428F",
+      "end": "0x0242A7",
+      "byte_length": 25,
+      "en": "Start Episode 19?",
+      "status": "done"
+    },
+    {
+      "id": 889,
+      "bank": "09",
+      "start": "0x0242B1",
+      "end": "0x0242C9",
+      "byte_length": 25,
+      "en": "Start Episode 20?",
+      "status": "done"
+    },
+    {
+      "id": 890,
+      "bank": "09",
+      "start": "0x0242D1",
+      "end": "0x0242E9",
+      "byte_length": 25,
+      "en": "Start Episode 21?",
+      "status": "done"
+    },
+    {
+      "id": 891,
+      "bank": "09",
+      "start": "0x0242F1",
+      "end": "0x024309",
+      "byte_length": 25,
+      "en": "Start Episode 22?",
+      "status": "done"
+    },
+    {
+      "id": 892,
+      "bank": "09",
+      "start": "0x024311",
+      "end": "0x024329",
+      "byte_length": 25,
+      "en": "Start Episode 23?",
+      "status": "done"
+    },
+    {
+      "id": 893,
+      "bank": "09",
+      "start": "0x024331",
+      "end": "0x024349",
+      "byte_length": 25,
+      "en": "Start Episode 24?",
+      "status": "done"
+    },
+    {
+      "id": 894,
+      "bank": "09",
+      "start": "0x024351",
+      "end": "0x024367",
+      "byte_length": 23,
+      "en": "There's only 25 episodes,[BR]y'know.",
+      "status": "done"
+    },
+    {
+      "id": 895,
+      "bank": "09",
+      "start": "0x02436B",
+      "end": "0x02437A",
+      "byte_length": 16,
+      "en": "  Yes[BR]  No",
+      "status": "done"
+    },
+    {
+      "id": 896,
+      "bank": "09",
+      "start": "0x02438A",
+      "end": "0x024398",
+      "byte_length": 15,
+      "en": "On standby!",
+      "status": "done"
+    },
+    {
+      "id": 897,
+      "bank": "09",
+      "start": "0x02439B",
+      "end": "0x0243AB",
+      "byte_length": 17,
+      "en": "In progress!",
+      "status": "done"
+    },
+    {
+      "id": 898,
+      "bank": "09",
+      "start": "0x0243B4",
+      "end": "0x0243C6",
+      "byte_length": 19,
+      "en": "Out right now!",
+      "status": "done"
+    },
+    {
+      "id": 899,
+      "bank": "09",
+      "start": "0x0243C9",
+      "end": "0x0243D9",
+      "byte_length": 17,
+      "en": "Going out now.",
+      "status": "done"
+    },
+    {
+      "id": 900,
+      "bank": "09",
+      "start": "0x0243F0",
+      "end": "0x024413",
+      "byte_length": 36,
+      "en": "Heya.[BR]Sakura, you're up early, huh?",
+      "status": "done"
+    },
+    {
+      "id": 901,
+      "bank": "09",
+      "start": "0x024417",
+      "end": "0x02444F",
+      "byte_length": 57,
+      "en": "Ehehe.[BR]The new term starts today,[BR]y'know.[BR]And besides...",
+      "status": "done"
+    },
+    {
+      "id": 902,
+      "bank": "09",
+      "start": "0x024454",
+      "end": "0x02446E",
+      "byte_length": 27,
+      "en": "I get to see Yukito-san, too.",
+      "status": "done"
+    },
+    {
+      "id": 903,
+      "bank": "09",
+      "start": "0x024472",
+      "end": "0x0244AB",
+      "byte_length": 58,
+      "en": "If this kept up forever, it'd be[BR]even better, though.",
+      "status": "done"
+    },
+    {
+      "id": 904,
+      "bank": "09",
+      "start": "0x0244B3",
+      "end": "0x0244C5",
+      "byte_length": 19,
+      "en": "I-I'll do my best!",
+      "status": "done"
+    },
+    {
+      "id": 905,
+      "bank": "09",
+      "start": "0x0244C9",
+      "end": "0x02451B",
+      "byte_length": 83,
+      "en": "Fujitaka: \"Sakuraaa![BR]Your lunch is[BR]all ready!\"",
+      "status": "done"
+    },
+    {
+      "id": 906,
+      "bank": "09",
+      "start": "0x024523",
+      "end": "0x02452B",
+      "byte_length": 9,
+      "en": "Coming!",
+      "status": "done"
+    },
+    {
+      "id": 907,
+      "bank": "09",
+      "start": "0x024535",
+      "end": "0x024545",
+      "byte_length": 17,
+      "en": "I'm off!",
+      "status": "done"
+    },
+    {
+      "id": 908,
+      "bank": "09",
+      "start": "0x024549",
+      "end": "0x024559",
+      "byte_length": 17,
+      "en": "Take care now!",
+      "status": "done"
+    },
+    {
+      "id": 909,
+      "bank": "09",
+      "start": "0x02456A",
+      "end": "0x02458A",
+      "byte_length": 33,
+      "en": "I'm home.[BR]Ahh.[BR]That was scary!",
+      "status": "done"
+    },
+    {
+      "id": 910,
+      "bank": "09",
+      "start": "0x024590",
+      "end": "0x0245A4",
+      "byte_length": 21,
+      "en": "Did somethin' happen?",
+      "status": "done"
+    },
+    {
+      "id": 911,
+      "bank": "09",
+      "start": "0x0245A8",
+      "end": "0x0245DE",
+      "byte_length": 55,
+      "en": "Yeah.[BR]Remember the girl who came to[BR]Li-kun's house?",
+      "status": "done"
+    },
+    {
+      "id": 912,
+      "bank": "09",
+      "start": "0x0245E4",
+      "end": "0x024611",
+      "byte_length": 46,
+      "en": "Ahh, that sassy little girl?",
+      "status": "done"
+    },
+    {
+      "id": 913,
+      "bank": "09",
+      "start": "0x024615",
+      "end": "0x024670",
+      "byte_length": 92,
+      "en": "Y-yeah.[BR]Her name's Meiling-chan, and[BR]she transferred into my class[BR]today.",
+      "status": "done"
+    },
+    {
+      "id": 914,
+      "bank": "09",
+      "start": "0x024674",
+      "end": "0x024684",
+      "byte_length": 17,
+      "en": "Hooh, and then?",
+      "status": "done"
+    },
+    {
+      "id": 915,
+      "bank": "09",
+      "start": "0x02468E",
+      "end": "0x0246B9",
+      "byte_length": 44,
+      "en": "I feel like she has... something[BR]against me...",
+      "status": "done"
+    },
+    {
+      "id": 916,
+      "bank": "09",
+      "start": "0x0246C0",
+      "end": "0x0246F8",
+      "byte_length": 57,
+      "en": "All of a sudden, she said,[BR]'Syaoran is my fiance!'",
+      "status": "done"
+    },
+    {
+      "id": 917,
+      "bank": "09",
+      "start": "0x0246FC",
+      "end": "0x02471C",
+      "byte_length": 33,
+      "en": "That brat's fiance, huh.",
+      "status": "done"
+    },
+    {
+      "id": 918,
+      "bank": "09",
+      "start": "0x024720",
+      "end": "0x024769",
+      "byte_length": 74,
+      "en": "She kept staring at me the[BR]whole, whole time.[BR]It was like she was glaring at[BR]me.",
+      "status": "done"
+    },
+    {
+      "id": 919,
+      "bank": "09",
+      "start": "0x02476D",
+      "end": "0x02479E",
+      "byte_length": 50,
+      "en": "Fujitaka: \"Dinner's[BR]ready!\"",
+      "status": "done"
+    },
+    {
+      "id": 920,
+      "bank": "09",
+      "start": "0x0247A6",
+      "end": "0x0247AE",
+      "byte_length": 9,
+      "en": "Coming!",
+      "status": "done"
+    },
+    {
+      "id": 921,
+      "bank": "09",
+      "start": "0x0247B6",
+      "end": "0x0247ED",
+      "byte_length": 56,
+      "en": "He says tonight's dinner is a[BR]feast.[BR]I'll bring you some later!",
+      "status": "done"
+    },
+    {
+      "id": 922,
+      "bank": "09",
+      "start": "0x0247F3",
+      "end": "0x0247FB",
+      "byte_length": 9,
+      "en": "Yay!",
+      "status": "done"
+    },
+    {
+      "id": 923,
+      "bank": "09",
+      "start": "0x024813",
+      "end": "0x02482B",
+      "byte_length": 25,
+      "en": "Kero-chan, sorry to keep you[BR]waiting!",
+      "status": "done"
+    },
+    {
+      "id": 924,
+      "bank": "09",
+      "start": "0x024831",
+      "end": "0x024861",
+      "byte_length": 49,
+      "en": "Ooooooh![BR]What a feast.[BR]Let's eat!",
+      "status": "done"
+    },
+    {
+      "id": 925,
+      "bank": "09",
+      "start": "0x024867",
+      "end": "0x02487E",
+      "byte_length": 24,
+      "en": "Delicious.[BR]I'm so happy.",
+      "status": "done"
+    },
+    {
+      "id": 926,
+      "bank": "09",
+      "start": "0x024886",
+      "end": "0x02489E",
+      "byte_length": 25,
+      "en": "Y-you don't have to cry...",
+      "status": "done"
+    },
+    {
+      "id": 927,
+      "bank": "09",
+      "start": "0x0248A6",
+      "end": "0x02490C",
+      "byte_length": 103,
+      "en": "Oh! That's right, Kero-chan.[BR]Something in the paper caught[BR]my eye.[BR]I'll read it, so listen, okay?",
+      "status": "done"
+    },
+    {
+      "id": 928,
+      "bank": "09",
+      "start": "0x024910",
+      "end": "0x02496B",
+      "byte_length": 92,
+      "en": "In the town of Tomoeda, once[BR]again, an incident has[BR]occurred in which ranked[BR]martial artists were attacked.",
+      "status": "done"
+    },
+    {
+      "id": 929,
+      "bank": "09",
+      "start": "0x02496F",
+      "end": "0x0249B5",
+      "byte_length": 71,
+      "en": "It was as if the victims had[BR]been challenged to a martial[BR]arts match...",
+      "status": "done"
+    },
+    {
+      "id": 930,
+      "bank": "09",
+      "start": "0x0249B9",
+      "end": "0x024A2F",
+      "byte_length": 119,
+      "en": "And here, right here.[BR]Listen closely, okay?[BR]Witnesses said the culprit was[BR]a girl in strange clothes...",
+      "status": "done"
+    },
+    {
+      "id": 931,
+      "bank": "09",
+      "start": "0x024A33",
+      "end": "0x024A4B",
+      "byte_length": 25,
+      "en": "What do you think, Kero-chan?",
+      "status": "done"
+    },
+    {
+      "id": 932,
+      "bank": "09",
+      "start": "0x024A51",
+      "end": "0x024A82",
+      "byte_length": 50,
+      "en": "It might be a Clow Card.[BR]Wanna go check it out now?",
+      "status": "done"
+    },
+    {
+      "id": 933,
+      "bank": "09",
+      "start": "0x024A88",
+      "end": "0x024AB1",
+      "byte_length": 42,
+      "en": "...But before that, dessert,[BR]dessert.",
+      "status": "done"
+    },
+    {
+      "id": 934,
+      "bank": "09",
+      "start": "0x024AB9",
+      "end": "0x024ACD",
+      "byte_length": 21,
+      "en": ".............",
+      "status": "done"
+    },
+    {
+      "id": 935,
+      "bank": "09",
+      "start": "0x024AE4",
+      "end": "0x024B0B",
+      "byte_length": 40,
+      "en": "Hauu.[BR]I knew it would turn out like[BR]this.",
+      "status": "done"
+    },
+    {
+      "id": 936,
+      "bank": "09",
+      "start": "0x024B11",
+      "end": "0x024B3A",
+      "byte_length": 42,
+      "en": "What's with that gloomy face!",
+      "status": "done"
+    },
+    {
+      "id": 937,
+      "bank": "09",
+      "start": "0x024B40",
+      "end": "0x024B68",
+      "byte_length": 41,
+      "en": "C'mon.[BR]Let's hurry up and catch that[BR]card!",
+      "status": "done"
+    },
+    {
+      "id": 938,
+      "bank": "09",
+      "start": "0x024B72",
+      "end": "0x024B93",
+      "byte_length": 34,
+      "en": "Kero-chan, you certainly are[BR]fired up.",
+      "status": "done"
+    },
+    {
+      "id": 939,
+      "bank": "09",
+      "start": "0x024B9D",
+      "end": "0x024BDB",
+      "byte_length": 63,
+      "en": "It seems tonight's dinner and[BR]dessert were especially[BR]delicious.",
+      "status": "done"
+    },
+    {
+      "id": 940,
+      "bank": "09",
+      "start": "0x024BE5",
+      "end": "0x024BEF",
+      "byte_length": 11,
+      "en": "I see.",
+      "status": "done"
+    },
+    {
+      "id": 941,
+      "bank": "09",
+      "start": "0x024BF8",
+      "end": "0x024C1D",
+      "byte_length": 38,
+      "en": "Sure enough, there's a Clow[BR]Card presence.",
+      "status": "done"
+    },
+    {
+      "id": 942,
+      "bank": "09",
+      "start": "0x024C27",
+      "end": "0x024C48",
+      "byte_length": 34,
+      "en": "Yeah...[BR]I can feel it too.",
+      "status": "done"
+    },
+    {
+      "id": 943,
+      "bank": "09",
+      "start": "0x024C52",
+      "end": "0x024CAA",
+      "byte_length": 89,
+      "en": "Then, the girl in strange[BR]clothes who attacked the[BR]martial artists is...",
+      "status": "done"
+    },
+    {
+      "id": 944,
+      "bank": "09",
+      "start": "0x024CAE",
+      "end": "0x024CC8",
+      "byte_length": 27,
+      "en": "???: \"A Clow Card.\"",
+      "status": "done"
+    },
+    {
+      "id": 945,
+      "bank": "09",
+      "start": "0x024CD2",
+      "end": "0x024CE2",
+      "byte_length": 17,
+      "en": "Meiling-chan!",
+      "status": "done"
+    },
+    {
+      "id": 946,
+      "bank": "09",
+      "start": "0x024CEC",
+      "end": "0x024D17",
+      "byte_length": 44,
+      "en": "So you came looking for the[BR]card too.",
+      "status": "done"
+    },
+    {
+      "id": 947,
+      "bank": "09",
+      "start": "0x024D21",
+      "end": "0x024D3F",
+      "byte_length": 31,
+      "en": "Then, Meiling-chan too...?",
+      "status": "done"
+    },
+    {
+      "id": 948,
+      "bank": "09",
+      "start": "0x024D49",
+      "end": "0x024D76",
+      "byte_length": 46,
+      "en": "I'll catch it and give it to[BR]Syaoran.",
+      "status": "done"
+    },
+    {
+      "id": 949,
+      "bank": "09",
+      "start": "0x024D80",
+      "end": "0x024D9E",
+      "byte_length": 31,
+      "en": "The cards belong to Syaoran!",
+      "status": "done"
+    },
+    {
+      "id": 950,
+      "bank": "09",
+      "start": "0x024DA4",
+      "end": "0x024DEA",
+      "byte_length": 71,
+      "en": "What?![BR]Sakura is the one and only[BR]Cardcaptor I've acknowledged!",
+      "status": "done"
+    },
+    {
+      "id": 951,
+      "bank": "09",
+      "start": "0x024DEE",
+      "end": "0x024E0F",
+      "byte_length": 34,
+      "en": "What's that?[BR]Your shikigami?",
+      "status": "done"
+    },
+    {
+      "id": 952,
+      "bank": "09",
+      "start": "0x024E19",
+      "end": "0x024E52",
+      "byte_length": 58,
+      "en": "Kero-chan is the Beast of the[BR]Seal of the Clow Cards.",
+      "status": "done"
+    },
+    {
+      "id": 953,
+      "bank": "09",
+      "start": "0x024E5C",
+      "end": "0x024E86",
+      "byte_length": 43,
+      "en": "What?![BR]This thing that looks like a[BR]bath sponge?",
+      "status": "done"
+    },
+    {
+      "id": 954,
+      "bank": "09",
+      "start": "0x024E8A",
+      "end": "0x024EE1",
+      "byte_length": 88,
+      "en": "Say that one more tiiime!![BR]You little brat![BR]Look me in the eye and say it[BR]one more time!",
+      "status": "done"
+    },
+    {
+      "id": 955,
+      "bank": "09",
+      "start": "0x024EEB",
+      "end": "0x024F51",
+      "byte_length": 103,
+      "en": "Well.[BR]Even if the Beast of the Seal[BR]is with her, Syaoran has me,[BR]so Syaoran wins.",
+      "status": "done"
+    },
+    {
+      "id": 956,
+      "bank": "09",
+      "start": "0x024F5D",
+      "end": "0x024F73",
+      "byte_length": 23,
+      "en": "Hooeeeeeeeeee!!",
+      "status": "done"
+    },
+    {
+      "id": 957,
+      "bank": "09",
+      "start": "0x024F8E",
+      "end": "0x024FA2",
+      "byte_length": 21,
+      "en": "How marvelous!",
+      "status": "done"
+    },
+    {
+      "id": 958,
+      "bank": "09",
+      "start": "0x024FAC",
+      "end": "0x024FC2",
+      "byte_length": 23,
+      "en": "So frustrating, so[BR]frustrating!!",
+      "status": "done"
+    },
+    {
+      "id": 959,
+      "bank": "09",
+      "start": "0x024FCC",
+      "end": "0x024FFA",
+      "byte_length": 47,
+      "en": "I'll admit, you seem to be a[BR]little capable.[BR]But!",
+      "status": "done"
+    },
+    {
+      "id": 960,
+      "bank": "09",
+      "start": "0x025004",
+      "end": "0x025042",
+      "byte_length": 63,
+      "en": "The one who will gather all the[BR]Clow Cards is Syaoran!!",
+      "status": "done"
+    },
+    {
+      "id": 961,
+      "bank": "09",
+      "start": "0x02504C",
+      "end": "0x02505C",
+      "byte_length": 17,
+      "en": "Hooeeeeeee.",
+      "status": "done"
+    },
+    {
+      "id": 962,
+      "bank": "09",
+      "start": "0x025066",
+      "end": "0x0250A5",
+      "byte_length": 64,
+      "en": "My, human relationships have[BR]become rather complicated.",
+      "status": "done"
+    },
+    {
+      "id": 963,
+      "bank": "09",
+      "start": "0x0250AB",
+      "end": "0x0250D4",
+      "byte_length": 42,
+      "en": "This too is part of a[BR]Cardcaptor's trials.",
+      "status": "done"
+    },
+    {
+      "id": 964,
+      "bank": "09",
+      "start": "0x0250DE",
+      "end": "0x0250E6",
+      "byte_length": 9,
+      "en": "Is it?",
+      "status": "done"
+    },
+    {
+      "id": 965,
+      "bank": "09",
+      "start": "0x0250EA",
+      "end": "0x0250FA",
+      "byte_length": 17,
+      "en": "Nah, I made that up.",
+      "status": "done"
+    },
+    {
+      "id": 966,
+      "bank": "09",
+      "start": "0x025110",
+      "end": "0x02516B",
+      "byte_length": 92,
+      "en": "Today at school, there was[BR]talk that a singing voice was[BR]heard from the music room at[BR]night...",
+      "status": "done"
+    },
+    {
+      "id": 967,
+      "bank": "09",
+      "start": "0x025171",
+      "end": "0x02518F",
+      "byte_length": 31,
+      "en": "A singing voice in the music[BR]room, huh.",
+      "status": "done"
+    },
+    {
+      "id": 968,
+      "bank": "09",
+      "start": "0x025192",
+      "end": "0x0251AE",
+      "byte_length": 29,
+      "en": "That's gotta be a ghost,[BR]right?",
+      "status": "done"
+    },
+    {
+      "id": 969,
+      "bank": "09",
+      "start": "0x0251B2",
+      "end": "0x0251CC",
+      "byte_length": 27,
+      "en": "Stooop iiiit.",
+      "status": "done"
+    },
+    {
+      "id": 970,
+      "bank": "09",
+      "start": "0x0251D0",
+      "end": "0x02521A",
+      "byte_length": 75,
+      "en": "Singing from the music room at[BR]night.[BR]A staple of the school's seven[BR]mysteries, ain't it?",
+      "status": "done"
+    },
+    {
+      "id": 971,
+      "bank": "09",
+      "start": "0x02521E",
+      "end": "0x02527D",
+      "byte_length": 96,
+      "en": "B-but a faint trace of a card[BR]was left in the music room.[BR]And Li-kun said so too.",
+      "status": "done"
+    },
+    {
+      "id": 972,
+      "bank": "09",
+      "start": "0x025283",
+      "end": "0x0252D8",
+      "byte_length": 86,
+      "en": "All right![BR]So that brat doesn't beat us[BR]to it, tonight we sneak into[BR]the school's music room!",
+      "status": "done"
+    },
+    {
+      "id": 973,
+      "bank": "09",
+      "start": "0x0252E0",
+      "end": "0x0252E8",
+      "byte_length": 9,
+      "en": "No way!!",
+      "status": "done"
+    },
+    {
+      "id": 974,
+      "bank": "09",
+      "start": "0x0252EE",
+      "end": "0x0252F8",
+      "byte_length": 11,
+      "en": "Why not?",
+      "status": "done"
+    },
+    {
+      "id": 975,
+      "bank": "09",
+      "start": "0x0252FC",
+      "end": "0x025306",
+      "byte_length": 11,
+      "en": "Nooo!",
+      "status": "done"
+    },
+    {
+      "id": 976,
+      "bank": "09",
+      "start": "0x02530B",
+      "end": "0x025373",
+      "byte_length": 105,
+      "en": "Even if the music room thing is[BR]a card's doing, the school is[BR]full of other scary stories!",
+      "status": "done"
+    },
+    {
+      "id": 977,
+      "bank": "09",
+      "start": "0x025377",
+      "end": "0x025383",
+      "byte_length": 13,
+      "en": "Hey, come on!",
+      "status": "done"
+    },
+    {
+      "id": 978,
+      "bank": "09",
+      "start": "0x02538B",
+      "end": "0x0253E2",
+      "byte_length": 88,
+      "en": "I know![BR]I'll go get some tea![BR]You'll have some with me too,[BR]right, Kero-chan! Okay! Okay!",
+      "status": "done"
+    },
+    {
+      "id": 979,
+      "bank": "09",
+      "start": "0x0253EB",
+      "end": "0x025453",
+      "byte_length": 105,
+      "en": "Sheesh.[BR]What's the world's one and[BR]only Cardcaptor gonna do,[BR]scared of the school at night?",
+      "status": "done"
+    },
+    {
+      "id": 980,
+      "bank": "09",
+      "start": "0x025466",
+      "end": "0x025484",
+      "byte_length": 31,
+      "en": "I'm going to school tonight.",
+      "status": "done"
+    },
+    {
+      "id": 981,
+      "bank": "09",
+      "start": "0x02548A",
+      "end": "0x0254A5",
+      "byte_length": 28,
+      "en": "What's this?[BR]Did somethin' happen?",
+      "status": "done"
+    },
+    {
+      "id": 982,
+      "bank": "09",
+      "start": "0x0254AF",
+      "end": "0x0254E9",
+      "byte_length": 59,
+      "en": "Yukito-san said he'd like to[BR]hear the gho...st's voice.",
+      "status": "done"
+    },
+    {
+      "id": 983,
+      "bank": "09",
+      "start": "0x0254EF",
+      "end": "0x025503",
+      "byte_length": 21,
+      "en": "That's your reason?!",
+      "status": "done"
+    },
+    {
+      "id": 984,
+      "bank": "09",
+      "start": "0x02550C",
+      "end": "0x025516",
+      "byte_length": 11,
+      "en": "Well, yeah...",
+      "status": "done"
+    },
+    {
+      "id": 985,
+      "bank": "09",
+      "start": "0x02551C",
+      "end": "0x025560",
+      "byte_length": 69,
+      "en": "Your motive's a bit[BR]questionable, but if you're[BR]willin' to do it, well, fine.",
+      "status": "done"
+    },
+    {
+      "id": 986,
+      "bank": "09",
+      "start": "0x025566",
+      "end": "0x025589",
+      "byte_length": 36,
+      "en": "It's Cardcaptor Sakura's time[BR]to shine!",
+      "status": "done"
+    },
+    {
+      "id": 987,
+      "bank": "09",
+      "start": "0x0255A1",
+      "end": "0x0255D9",
+      "byte_length": 57,
+      "en": "H-hooeee.[BR]I'm scared.[BR]Aren't you scared,[BR]Tomoyo-chan?",
+      "status": "done"
+    },
+    {
+      "id": 988,
+      "bank": "09",
+      "start": "0x0255E3",
+      "end": "0x025638",
+      "byte_length": 86,
+      "en": "Not particularly.[BR]More than that, I'm worried[BR]about missing Sakura-chan's[BR]best shot.",
+      "status": "done"
+    },
+    {
+      "id": 989,
+      "bank": "09",
+      "start": "0x025642",
+      "end": "0x02564A",
+      "byte_length": 9,
+      "en": "Hooee.",
+      "status": "done"
+    },
+    {
+      "id": 990,
+      "bank": "09",
+      "start": "0x025650",
+      "end": "0x025673",
+      "byte_length": 36,
+      "en": "Did you hear that singing voice[BR]too, Tomoyo?",
+      "status": "done"
+    },
+    {
+      "id": 991,
+      "bank": "09",
+      "start": "0x02567D",
+      "end": "0x0256E3",
+      "byte_length": 103,
+      "en": "No.[BR]I haven't heard it.[BR]Even staying late for practice,[BR]it's only until 7.",
+      "status": "done"
+    },
+    {
+      "id": 992,
+      "bank": "09",
+      "start": "0x0256ED",
+      "end": "0x025716",
+      "byte_length": 42,
+      "en": "S-somehow...[BR]it really is scary...",
+      "status": "done"
+    },
+    {
+      "id": 993,
+      "bank": "09",
+      "start": "0x02571A",
+      "end": "0x025730",
+      "byte_length": 23,
+      "en": "???: \"...Hey.\"",
+      "status": "done"
+    },
+    {
+      "id": 994,
+      "bank": "09",
+      "start": "0x025738",
+      "end": "0x025750",
+      "byte_length": 25,
+      "en": "Hooeeeeeeeeee!!!",
+      "status": "done"
+    },
+    {
+      "id": 995,
+      "bank": "09",
+      "start": "0x02575A",
+      "end": "0x025760",
+      "byte_length": 7,
+      "en": "Uwah!",
+      "status": "done"
+    },
+    {
+      "id": 996,
+      "bank": "09",
+      "start": "0x02576A",
+      "end": "0x025772",
+      "byte_length": 9,
+      "en": "Kyaa!",
+      "status": "done"
+    },
+    {
+      "id": 997,
+      "bank": "09",
+      "start": "0x02577C",
+      "end": "0x02579B",
+      "byte_length": 32,
+      "en": "Li-kun!![BR]Meiling-chan!!",
+      "status": "done"
+    },
+    {
+      "id": 998,
+      "bank": "09",
+      "start": "0x0257A2",
+      "end": "0x0257B7",
+      "byte_length": 22,
+      "en": "Ahh.[BR]You startled me.",
+      "status": "done"
+    },
+    {
+      "id": 999,
+      "bank": "09",
+      "start": "0x0257C1",
+      "end": "0x0257DC",
+      "byte_length": 28,
+      "en": "We're the ones who were[BR]startled!",
+      "status": "done"
+    },
+    {
+      "id": 1000,
+      "bank": "09",
+      "start": "0x0257E2",
+      "end": "0x025817",
+      "byte_length": 54,
+      "en": "You're wearin' your battle[BR]outfit and even carryin' a[BR]sword on your back, so...",
+      "status": "done"
+    },
+    {
+      "id": 1001,
+      "bank": "09",
+      "start": "0x02581B",
+      "end": "0x025842",
+      "byte_length": 40,
+      "en": "You came lookin' for the Clow[BR]Cards, didn't ya, brat?",
+      "status": "done"
+    },
+    {
+      "id": 1002,
+      "bank": "09",
+      "start": "0x02584C",
+      "end": "0x02585E",
+      "byte_length": 19,
+      "en": "Who are you calling a brat!",
+      "status": "done"
+    },
+    {
+      "id": 1003,
+      "bank": "09",
+      "start": "0x025864",
+      "end": "0x0258A0",
+      "byte_length": 61,
+      "en": "Anybody who ain't even lived[BR]10 years yet is plenty of a[BR]brat!",
+      "status": "done"
+    },
+    {
+      "id": 1004,
+      "bank": "09",
+      "start": "0x0258A4",
+      "end": "0x0258CB",
+      "byte_length": 40,
+      "en": "And ya even brought the little[BR]girl along, huh.",
+      "status": "done"
+    },
+    {
+      "id": 1005,
+      "bank": "09",
+      "start": "0x0258D5",
+      "end": "0x025900",
+      "byte_length": 44,
+      "en": "Are you saying I shouldn't[BR]have come along?!",
+      "status": "done"
+    },
+    {
+      "id": 1006,
+      "bank": "09",
+      "start": "0x02590A",
+      "end": "0x025912",
+      "byte_length": 9,
+      "en": "You can't!",
+      "status": "done"
+    },
+    {
+      "id": 1007,
+      "bank": "09",
+      "start": "0x02591C",
+      "end": "0x025926",
+      "byte_length": 11,
+      "en": "Why not?",
+      "status": "done"
+    },
+    {
+      "id": 1008,
+      "bank": "09",
+      "start": "0x025930",
+      "end": "0x025980",
+      "byte_length": 81,
+      "en": "If something happens, Meiling,[BR]you have no magic, so there's[BR]no way you could handle it.",
+      "status": "done"
+    },
+    {
+      "id": 1009,
+      "bank": "09",
+      "start": "0x02598A",
+      "end": "0x02599C",
+      "byte_length": 19,
+      "en": "Then what about her?",
+      "status": "done"
+    },
+    {
+      "id": 1010,
+      "bank": "09",
+      "start": "0x0259A6",
+      "end": "0x0259C6",
+      "byte_length": 33,
+      "en": "I am the record keeper.",
+      "status": "done"
+    },
+    {
+      "id": 1011,
+      "bank": "09",
+      "start": "0x0259D0",
+      "end": "0x0259F7",
+      "byte_length": 40,
+      "en": "I should have brought a[BR]camera too!",
+      "status": "done"
+    },
+    {
+      "id": 1012,
+      "bank": "09",
+      "start": "0x025A01",
+      "end": "0x025A26",
+      "byte_length": 38,
+      "en": "That's what I mean![BR]This isn't a game...!",
+      "status": "done"
+    },
+    {
+      "id": 1013,
+      "bank": "09",
+      "start": "0x025A30",
+      "end": "0x025A44",
+      "byte_length": 21,
+      "en": "Don't you hear something?",
+      "status": "done"
+    },
+    {
+      "id": 1014,
+      "bank": "09",
+      "start": "0x025A48",
+      "end": "0x025A5A",
+      "byte_length": 19,
+      "en": "Is this... singing...?",
+      "status": "done"
+    },
+    {
+      "id": 1015,
+      "bank": "09",
+      "start": "0x025A64",
+      "end": "0x025A89",
+      "byte_length": 38,
+      "en": "...So the rumor was true.",
+      "status": "done"
+    },
+    {
+      "id": 1016,
+      "bank": "09",
+      "start": "0x025A8F",
+      "end": "0x025A9B",
+      "byte_length": 13,
+      "en": "Where's it comin' from?",
+      "status": "done"
+    },
+    {
+      "id": 1017,
+      "bank": "09",
+      "start": "0x025AA5",
+      "end": "0x025AD1",
+      "byte_length": 45,
+      "en": "Hey, hey. This isn't a gho...st,[BR]right?",
+      "status": "done"
+    },
+    {
+      "id": 1018,
+      "bank": "09",
+      "start": "0x025ADB",
+      "end": "0x025AE7",
+      "byte_length": 13,
+      "en": "This...",
+      "status": "done"
+    },
+    {
+      "id": 1019,
+      "bank": "09",
+      "start": "0x025AF1",
+      "end": "0x025AFD",
+      "byte_length": 13,
+      "en": "What's wrong?",
+      "status": "done"
+    },
+    {
+      "id": 1020,
+      "bank": "09",
+      "start": "0x025B07",
+      "end": "0x025B25",
+      "byte_length": 31,
+      "en": "It sounds familiar somehow...",
+      "status": "done"
+    },
+    {
+      "id": 1021,
+      "bank": "09",
+      "start": "0x025B2F",
+      "end": "0x025B3B",
+      "byte_length": 13,
+      "en": "You know it?",
+      "status": "done"
+    },
+    {
+      "id": 1022,
+      "bank": "09",
+      "start": "0x025B45",
+      "end": "0x025B65",
+      "byte_length": 33,
+      "en": "I feel like I've heard it[BR]before...",
+      "status": "done"
+    },
+    {
+      "id": 1023,
+      "bank": "09",
+      "start": "0x025B6F",
+      "end": "0x025B98",
+      "byte_length": 42,
+      "en": "You didn't hear it as one of[BR]the seven mysteries, right?",
+      "status": "done"
+    },
+    {
+      "id": 1024,
+      "bank": "09",
+      "start": "0x025BA2",
+      "end": "0x025BC2",
+      "byte_length": 33,
+      "en": "I don't think so, but...",
+      "status": "done"
+    },
+    {
+      "id": 1025,
+      "bank": "09",
+      "start": "0x025BCC",
+      "end": "0x025C0E",
+      "byte_length": 67,
+      "en": "If you say 'I think,' that[BR]means it might not be[BR]different, right?",
+      "status": "done"
+    },
+    {
+      "id": 1026,
+      "bank": "09",
+      "start": "0x025C18",
+      "end": "0x025C34",
+      "byte_length": 29,
+      "en": "M-maybe I really...",
+      "status": "done"
+    },
+    {
+      "id": 1027,
+      "bank": "09",
+      "start": "0x025C3A",
+      "end": "0x025C78",
+      "byte_length": 63,
+      "en": "Hey, hey.[BR]Weren't ya all fired up about[BR]recordin' this voice?",
+      "status": "done"
+    },
+    {
+      "id": 1028,
+      "bank": "09",
+      "start": "0x025C82",
+      "end": "0x025C92",
+      "byte_length": 17,
+      "en": "Th-that's right!",
+      "status": "done"
+    },
+    {
+      "id": 1029,
+      "bank": "09",
+      "start": "0x025C9C",
+      "end": "0x025CB8",
+      "byte_length": 29,
+      "en": "What are you going to do by[BR]recording it?",
+      "status": "done"
+    },
+    {
+      "id": 1030,
+      "bank": "09",
+      "start": "0x025CBE",
+      "end": "0x025CF0",
+      "byte_length": 51,
+      "en": "Seems there's someone who[BR]wants to hear it.[BR]Yuki...",
+      "status": "done"
+    },
+    {
+      "id": 1031,
+      "bank": "09",
+      "start": "0x025CFC",
+      "end": "0x025D43",
+      "byte_length": 72,
+      "en": "Ahahahaha.[BR]There was a rumor that it was[BR]a beautiful voice, so.[BR]Ahahahaha.",
+      "status": "done"
+    },
+    {
+      "id": 1032,
+      "bank": "09",
+      "start": "0x025D47",
+      "end": "0x025D53",
+      "byte_length": 13,
+      "en": "Muuuuu!!",
+      "status": "done"
+    },
+    {
+      "id": 1033,
+      "bank": "09",
+      "start": "0x025D5D",
+      "end": "0x025D6A",
+      "byte_length": 14,
+      "en": "Ah![BR]Sorry!",
+      "status": "done"
+    },
+    {
+      "id": 1034,
+      "bank": "09",
+      "start": "0x025D6E",
+      "end": "0x025D88",
+      "byte_length": 27,
+      "en": "I-I thought I was gonna die...",
+      "status": "done"
+    },
+    {
+      "id": 1035,
+      "bank": "09",
+      "start": "0x025D94",
+      "end": "0x025DBD",
+      "byte_length": 42,
+      "en": "...It really is a piece I know.",
+      "status": "done"
+    },
+    {
+      "id": 1036,
+      "bank": "09",
+      "start": "0x025DC7",
+      "end": "0x025E03",
+      "byte_length": 61,
+      "en": "Huh? I feel like I've heard this[BR]piece before too...",
+      "status": "done"
+    },
+    {
+      "id": 1037,
+      "bank": "09",
+      "start": "0x025E0D",
+      "end": "0x025E15",
+      "byte_length": 9,
+      "en": "This is!",
+      "status": "done"
+    },
+    {
+      "id": 1038,
+      "bank": "09",
+      "start": "0x025E1F",
+      "end": "0x025E48",
+      "byte_length": 42,
+      "en": "It's the song Tomoyo-chan[BR]was singing, right!",
+      "status": "done"
+    },
+    {
+      "id": 1039,
+      "bank": "09",
+      "start": "0x025E52",
+      "end": "0x025E9F",
+      "byte_length": 78,
+      "en": "Yes. It's the piece I've been[BR]practicing for the national[BR]competition.",
+      "status": "done"
+    },
+    {
+      "id": 1040,
+      "bank": "09",
+      "start": "0x025EB7",
+      "end": "0x025EDE",
+      "byte_length": 40,
+      "en": "This voice...[BR]Tomoyo-chan...?",
+      "status": "done"
+    },
+    {
+      "id": 1041,
+      "bank": "09",
+      "start": "0x025EE8",
+      "end": "0x025F04",
+      "byte_length": 29,
+      "en": "...It seems so...",
+      "status": "done"
+    },
+    {
+      "id": 1042,
+      "bank": "09",
+      "start": "0x025F0A",
+      "end": "0x025F30",
+      "byte_length": 39,
+      "en": "I see.[BR]I've got it.[BR]This is...",
+      "status": "done"
+    },
+    {
+      "id": 1043,
+      "bank": "09",
+      "start": "0x025F3A",
+      "end": "0x025F50",
+      "byte_length": 23,
+      "en": "It's the Song card.",
+      "status": "done"
+    },
+    {
+      "id": 1044,
+      "bank": "09",
+      "start": "0x025F56",
+      "end": "0x025F77",
+      "byte_length": 34,
+      "en": "I was about to say that!",
+      "status": "done"
+    },
+    {
+      "id": 1045,
+      "bank": "09",
+      "start": "0x025F81",
+      "end": "0x025FA2",
+      "byte_length": 34,
+      "en": "Song? What can that card do?",
+      "status": "done"
+    },
+    {
+      "id": 1046,
+      "bank": "09",
+      "start": "0x025FA8",
+      "end": "0x025FBE",
+      "byte_length": 23,
+      "en": "It's a card that sings.",
+      "status": "done"
+    },
+    {
+      "id": 1047,
+      "bank": "09",
+      "start": "0x025FC8",
+      "end": "0x025FDE",
+      "byte_length": 23,
+      "en": "What does it do by singing?",
+      "status": "done"
+    },
+    {
+      "id": 1048,
+      "bank": "09",
+      "start": "0x025FE2",
+      "end": "0x025FEC",
+      "byte_length": 11,
+      "en": "Ya listen.",
+      "status": "done"
+    },
+    {
+      "id": 1049,
+      "bank": "09",
+      "start": "0x025FF6",
+      "end": "0x026000",
+      "byte_length": 11,
+      "en": "Anything else?",
+      "status": "done"
+    },
+    {
+      "id": 1050,
+      "bank": "09",
+      "start": "0x026004",
+      "end": "0x026010",
+      "byte_length": 13,
+      "en": "That's all.",
+      "status": "done"
+    },
+    {
+      "id": 1051,
+      "bank": "09",
+      "start": "0x02601A",
+      "end": "0x026045",
+      "byte_length": 44,
+      "en": "Then why is it Tomoyo-chan's[BR]voice?",
+      "status": "done"
+    },
+    {
+      "id": 1052,
+      "bank": "09",
+      "start": "0x026049",
+      "end": "0x0260A1",
+      "byte_length": 89,
+      "en": "Song's made to copy the[BR]singing of whoever sings[BR]better than anyone else.",
+      "status": "done"
+    },
+    {
+      "id": 1053,
+      "bank": "09",
+      "start": "0x0260AB",
+      "end": "0x0260B1",
+      "byte_length": 7,
+      "en": "Oh my.",
+      "status": "done"
+    },
+    {
+      "id": 1054,
+      "bank": "09",
+      "start": "0x0260BB",
+      "end": "0x0260F3",
+      "byte_length": 57,
+      "en": "I see, Tomoyo-chan really is a[BR]good singer, after all.",
+      "status": "done"
+    },
+    {
+      "id": 1055,
+      "bank": "09",
+      "start": "0x0260FD",
+      "end": "0x026122",
+      "byte_length": 38,
+      "en": "I'm good at singing too, you[BR]know!",
+      "status": "done"
+    },
+    {
+      "id": 1056,
+      "bank": "09",
+      "start": "0x026128",
+      "end": "0x02616A",
+      "byte_length": 67,
+      "en": "If it copied a little brat's[BR]singing, that'd be a disgrace[BR]to the Clow Cards.",
+      "status": "done"
+    },
+    {
+      "id": 1057,
+      "bank": "09",
+      "start": "0x026174",
+      "end": "0x026184",
+      "byte_length": 17,
+      "en": "What did you say?!",
+      "status": "done"
+    },
+    {
+      "id": 1058,
+      "bank": "09",
+      "start": "0x02618E",
+      "end": "0x0261BF",
+      "byte_length": 50,
+      "en": "But why did it start singing[BR]once night fell?",
+      "status": "done"
+    },
+    {
+      "id": 1059,
+      "bank": "09",
+      "start": "0x0261C5",
+      "end": "0x0261E6",
+      "byte_length": 34,
+      "en": "Even I don't know that much,[BR]brat.",
+      "status": "done"
+    },
+    {
+      "id": 1060,
+      "bank": "09",
+      "start": "0x0261EB",
+      "end": "0x02621C",
+      "byte_length": 50,
+      "en": "Tomoyo. Are you still[BR]practicing this song?",
+      "status": "done"
+    },
+    {
+      "id": 1061,
+      "bank": "09",
+      "start": "0x026226",
+      "end": "0x026254",
+      "byte_length": 47,
+      "en": "Yes.[BR]The high notes are still[BR]unsteady...",
+      "status": "done"
+    },
+    {
+      "id": 1062,
+      "bank": "09",
+      "start": "0x02625A",
+      "end": "0x0262DC",
+      "byte_length": 131,
+      "en": "So, y'see.[BR]The Tomoyo it copied didn't[BR]think it was perfect, so Song[BR]kept practicing hard too.",
+      "status": "done"
+    },
+    {
+      "id": 1063,
+      "bank": "09",
+      "start": "0x0262E6",
+      "end": "0x026313",
+      "byte_length": 46,
+      "en": "The card is so devoted to[BR]practicing.",
+      "status": "done"
+    },
+    {
+      "id": 1064,
+      "bank": "09",
+      "start": "0x02631D",
+      "end": "0x026355",
+      "byte_length": 57,
+      "en": "S-so it really wasn't a gho...st.",
+      "status": "done"
+    },
+    {
+      "id": 1065,
+      "bank": "09",
+      "start": "0x02635C",
+      "end": "0x026368",
+      "byte_length": 13,
+      "en": "Thank goodness.",
+      "status": "done"
+    },
+    {
+      "id": 1066,
+      "bank": "09",
+      "start": "0x026372",
+      "end": "0x0263D5",
+      "byte_length": 100,
+      "en": "But we can't just leave it like[BR]this, can we?[BR]If we don't do something, the[BR]ghost rumors will get worse.",
+      "status": "done"
+    },
+    {
+      "id": 1067,
+      "bank": "09",
+      "start": "0x0263DF",
+      "end": "0x02642C",
+      "byte_length": 78,
+      "en": "That's right.[BR]Someone might realize it's[BR]Tomoyo-chan's voice, too.",
+      "status": "done"
+    },
+    {
+      "id": 1068,
+      "bank": "09",
+      "start": "0x026436",
+      "end": "0x026452",
+      "byte_length": 29,
+      "en": "What should we do?",
+      "status": "done"
+    },
+    {
+      "id": 1069,
+      "bank": "09",
+      "start": "0x02645C",
+      "end": "0x0264DA",
+      "byte_length": 127,
+      "en": "Hey! How about this?[BR]I'll sing in front of the card![BR]If it hears my perfect singing,[BR]the card will be satisfied and...",
+      "status": "done"
+    },
+    {
+      "id": 1070,
+      "bank": "09",
+      "start": "0x0264E0",
+      "end": "0x0264EC",
+      "byte_length": 13,
+      "en": "Ignore her.",
+      "status": "done"
+    },
+    {
+      "id": 1071,
+      "bank": "09",
+      "start": "0x0264F3",
+      "end": "0x026589",
+      "byte_length": 151,
+      "en": "If the Tomoyo it copied sings[BR]believing the song's complete,[BR]the card'll be happy and go[BR]back to normal...",
+      "status": "done"
+    },
+    {
+      "id": 1072,
+      "bank": "09",
+      "start": "0x026593",
+      "end": "0x0265B8",
+      "byte_length": 38,
+      "en": "Hey, what did you mean by[BR]that?!",
+      "status": "done"
+    },
+    {
+      "id": 1073,
+      "bank": "09",
+      "start": "0x0265C2",
+      "end": "0x0265DF",
+      "byte_length": 30,
+      "en": "It'll be all right.[BR]Definitely.",
+      "status": "done"
+    },
+    {
+      "id": 1074,
+      "bank": "09",
+      "start": "0x0265E9",
+      "end": "0x0265FB",
+      "byte_length": 19,
+      "en": "I'll try singing.",
+      "status": "done"
+    },
+    {
+      "id": 1075,
+      "bank": "09",
+      "start": "0x026614",
+      "end": "0x02662C",
+      "byte_length": 25,
+      "en": "Kero: \"Now, Sakura!\"",
+      "status": "done"
+    },
+    {
+      "id": 1076,
+      "bank": "09",
+      "start": "0x02663D",
+      "end": "0x026676",
+      "byte_length": 58,
+      "en": "Okay![BR]Return to the form you should[BR]be![BR]Clow Card!",
+      "status": "done"
+    },
+    {
+      "id": 1077,
+      "bank": "09",
+      "start": "0x02667F",
+      "end": "0x0266A7",
+      "byte_length": 41,
+      "en": "All right![BR]Well done.[BR]Tomoyo! Sakura!",
+      "status": "done"
+    },
+    {
+      "id": 1078,
+      "bank": "09",
+      "start": "0x0266B1",
+      "end": "0x026705",
+      "byte_length": 85,
+      "en": "Amazing, amazing![BR]Wonderful, Tomoyo-chan![BR]Right! Right! Wasn't it amazing![BR]Li-kun!",
+      "status": "done"
+    },
+    {
+      "id": 1079,
+      "bank": "09",
+      "start": "0x02670F",
+      "end": "0x02671B",
+      "byte_length": 13,
+      "en": "...Yeah.",
+      "status": "done"
+    },
+    {
+      "id": 1080,
+      "bank": "09",
+      "start": "0x026725",
+      "end": "0x026745",
+      "byte_length": 33,
+      "en": "Well, it was a good match for[BR]me.",
+      "status": "done"
+    },
+    {
+      "id": 1081,
+      "bank": "09",
+      "start": "0x02674B",
+      "end": "0x026757",
+      "byte_length": 13,
+      "en": "Ignore her.",
+      "status": "done"
+    },
+    {
+      "id": 1082,
+      "bank": "09",
+      "start": "0x02675A",
+      "end": "0x026787",
+      "byte_length": 46,
+      "en": "No wonder Song wanted to[BR]copy her.",
+      "status": "done"
+    },
+    {
+      "id": 1083,
+      "bank": "09",
+      "start": "0x026791",
+      "end": "0x02679D",
+      "byte_length": 13,
+      "en": "Hey!",
+      "status": "done"
+    },
+    {
+      "id": 1084,
+      "bank": "09",
+      "start": "0x0267A7",
+      "end": "0x0267BD",
+      "byte_length": 23,
+      "en": "Thank you very much.",
+      "status": "done"
+    },
+    {
+      "id": 1085,
+      "bank": "09",
+      "start": "0x0267C3",
+      "end": "0x0267FB",
+      "byte_length": 57,
+      "en": "Well, brat.[BR]You couldn't do a thing this[BR]time, huh.",
+      "status": "done"
+    },
+    {
+      "id": 1086,
+      "bank": "09",
+      "start": "0x026805",
+      "end": "0x02680F",
+      "byte_length": 11,
+      "en": "Ugh...",
+      "status": "done"
+    },
+    {
+      "id": 1087,
+      "bank": "09",
+      "start": "0x026813",
+      "end": "0x026846",
+      "byte_length": 52,
+      "en": "Well, that just means ya still[BR]ain't trained enough.",
+      "status": "done"
+    },
+    {
+      "id": 1088,
+      "bank": "09",
+      "start": "0x02684A",
+      "end": "0x02685C",
+      "byte_length": 19,
+      "en": "...Stuffed toy.",
+      "status": "done"
+    },
+    {
+      "id": 1089,
+      "bank": "09",
+      "start": "0x026862",
+      "end": "0x02687C",
+      "byte_length": 27,
+      "en": "Say that one more time!",
+      "status": "done"
+    },
+    {
+      "id": 1090,
+      "bank": "09",
+      "start": "0x026880",
+      "end": "0x026898",
+      "byte_length": 25,
+      "en": "Sakura: \"Aaaaaah!!\"",
+      "status": "done"
+    },
+    {
+      "id": 1091,
+      "bank": "09",
+      "start": "0x0268A2",
+      "end": "0x0268B0",
+      "byte_length": 15,
+      "en": "What's the matter?",
+      "status": "done"
+    },
+    {
+      "id": 1092,
+      "bank": "09",
+      "start": "0x0268BA",
+      "end": "0x026914",
+      "byte_length": 91,
+      "en": "I went to all the trouble of[BR]bringing a recorder, but I[BR]missed recording Song's song!",
+      "status": "done"
+    },
+    {
+      "id": 1093,
+      "bank": "09",
+      "start": "0x02691A",
+      "end": "0x026960",
+      "byte_length": 71,
+      "en": "That voice was Tomoyo's, so[BR]why not just have Tomoyo[BR]sing for ya?",
+      "status": "done"
+    },
+    {
+      "id": 1094,
+      "bank": "09",
+      "start": "0x026964",
+      "end": "0x026998",
+      "byte_length": 53,
+      "en": "But...[BR]The duet was so wonderful...",
+      "status": "done"
+    },
+    {
+      "id": 1095,
+      "bank": "09",
+      "start": "0x0269A2",
+      "end": "0x0269F7",
+      "byte_length": 86,
+      "en": "Then why not write your name[BR]on the card and have it sing[BR]one more time?",
+      "status": "done"
+    },
+    {
+      "id": 1096,
+      "bank": "09",
+      "start": "0x0269FD",
+      "end": "0x026A22",
+      "byte_length": 38,
+      "en": "I was just about to say that!",
+      "status": "done"
+    },
+    {
+      "id": 1097,
+      "bank": "09",
+      "start": "0x026A2C",
+      "end": "0x026A48",
+      "byte_length": 29,
+      "en": "S-a-k-u-r-a.[BR]Okay![BR]I wrote it!",
+      "status": "done"
+    },
+    {
+      "id": 1098,
+      "bank": "09",
+      "start": "0x026A4E",
+      "end": "0x026A6C",
+      "byte_length": 31,
+      "en": "The recording is ready!",
+      "status": "done"
+    },
+    {
+      "id": 1099,
+      "bank": "09",
+      "start": "0x026A76",
+      "end": "0x026AAA",
+      "byte_length": 53,
+      "en": "Ah! Hey, hey![BR]If I sing along...!",
+      "status": "done"
+    },
+    {
+      "id": 1100,
+      "bank": "09",
+      "start": "0x026AAE",
+      "end": "0x026ABA",
+      "byte_length": 13,
+      "en": "Ignore her.",
+      "status": "done"
+    },
+    {
+      "id": 1101,
+      "bank": "09",
+      "start": "0x026AC4",
+      "end": "0x026ACA",
+      "byte_length": 7,
+      "en": "Grr!",
+      "status": "done"
+    },
+    {
+      "id": 1102,
+      "bank": "09",
+      "start": "0x026AD4",
+      "end": "0x026AEE",
+      "byte_length": 27,
+      "en": "Tomoyo-chan, good luck!",
+      "status": "done"
+    },
+    {
+      "id": 1103,
+      "bank": "09",
+      "start": "0x026AF8",
+      "end": "0x026B21",
+      "byte_length": 42,
+      "en": "I'll do my best to sing with the[BR]card.",
+      "status": "done"
+    },
+    {
+      "id": 1104,
+      "bank": "09",
+      "start": "0x026B2B",
+      "end": "0x026B54",
+      "byte_length": 42,
+      "en": "Deliver unto me the finest[BR]singing voice there is.",
+      "status": "done"
+    },
+    {
+      "id": 1105,
+      "bank": "09",
+      "start": "0x026B59",
+      "end": "0x026B61",
+      "byte_length": 9,
+      "en": "Song!",
+      "status": "done"
+    },
+    {
+      "id": 1106,
+      "bank": "09",
+      "start": "0x0270FE",
+      "end": "0x027129",
+      "byte_length": 44,
+      "en": "Sakura~.[BR]Did somethin' fun happen?",
+      "status": "done"
+    },
+    {
+      "id": 1107,
+      "bank": "09",
+      "start": "0x027131",
+      "end": "0x02717F",
+      "byte_length": 79,
+      "en": "Today, Tomoyo-chan made[BR]lots of lunch and brought it[BR]for me.",
+      "status": "done"
+    },
+    {
+      "id": 1108,
+      "bank": "09",
+      "start": "0x027184",
+      "end": "0x027188",
+      "byte_length": 5,
+      "en": "Ah!",
+      "status": "done"
+    },
+    {
+      "id": 1109,
+      "bank": "09",
+      "start": "0x02718E",
+      "end": "0x0271BA",
+      "byte_length": 45,
+      "en": "Hooh![BR]I bet that was tasty, huh?[BR]Sakura!",
+      "status": "done"
+    },
+    {
+      "id": 1110,
+      "bank": "09",
+      "start": "0x0271C2",
+      "end": "0x0271FC",
+      "byte_length": 59,
+      "en": "I-I thought about bringing[BR]some for Kero-chan too, but...",
+      "status": "done"
+    },
+    {
+      "id": 1111,
+      "bank": "09",
+      "start": "0x027200",
+      "end": "0x027214",
+      "byte_length": 21,
+      "en": "But... what?",
+      "status": "done"
+    },
+    {
+      "id": 1112,
+      "bank": "09",
+      "start": "0x027218",
+      "end": "0x027238",
+      "byte_length": 33,
+      "en": "I ate...... all of it.",
+      "status": "done"
+    },
+    {
+      "id": 1113,
+      "bank": "09",
+      "start": "0x02723C",
+      "end": "0x02725A",
+      "byte_length": 31,
+      "en": "Whaaaaaaat!!!!!",
+      "status": "done"
+    },
+    {
+      "id": 1114,
+      "bank": "09",
+      "start": "0x02725E",
+      "end": "0x02728C",
+      "byte_length": 47,
+      "en": "Next time, I'll make some for[BR]you, okay? Okay?",
+      "status": "done"
+    },
+    {
+      "id": 1115,
+      "bank": "09",
+      "start": "0x027292",
+      "end": "0x0272A6",
+      "byte_length": 21,
+      "en": "...Guess I got no choice.",
+      "status": "done"
+    },
+    {
+      "id": 1116,
+      "bank": "09",
+      "start": "0x0272B5",
+      "end": "0x0272BF",
+      "byte_length": 11,
+      "en": "Wah!!!",
+      "status": "done"
+    },
+    {
+      "id": 1117,
+      "bank": "09",
+      "start": "0x0272C7",
+      "end": "0x0272E0",
+      "byte_length": 26,
+      "en": "Waaah!!![BR]Wh-what?!",
+      "status": "done"
+    },
+    {
+      "id": 1118,
+      "bank": "09",
+      "start": "0x0272E6",
+      "end": "0x0272FB",
+      "byte_length": 22,
+      "en": "Nah.[BR]No reason.",
+      "status": "done"
+    },
+    {
+      "id": 1119,
+      "bank": "09",
+      "start": "0x027303",
+      "end": "0x02730F",
+      "byte_length": 13,
+      "en": "What's that supposed to[BR]mean?",
+      "status": "done"
+    },
+    {
+      "id": 1120,
+      "bank": "09",
+      "start": "0x02731C",
+      "end": "0x02732A",
+      "byte_length": 15,
+      "en": "Hey, Sakura.",
+      "status": "done"
+    },
+    {
+      "id": 1121,
+      "bank": "09",
+      "start": "0x02732E",
+      "end": "0x027347",
+      "byte_length": 26,
+      "en": "Hm?[BR]What is it, Kero-chan?",
+      "status": "done"
+    },
+    {
+      "id": 1122,
+      "bank": "09",
+      "start": "0x02734B",
+      "end": "0x02736E",
+      "byte_length": 36,
+      "en": "Got any dreams for the future[BR]or somethin'?",
+      "status": "done"
+    },
+    {
+      "id": 1123,
+      "bank": "09",
+      "start": "0x027376",
+      "end": "0x02738C",
+      "byte_length": 23,
+      "en": "What's this, all of a sudden?",
+      "status": "done"
+    },
+    {
+      "id": 1124,
+      "bank": "09",
+      "start": "0x027392",
+      "end": "0x0273A2",
+      "byte_length": 17,
+      "en": "No reason, really.",
+      "status": "done"
+    },
+    {
+      "id": 1125,
+      "bank": "09",
+      "start": "0x0273AA",
+      "end": "0x0273B2",
+      "byte_length": 9,
+      "en": "Hmm~",
+      "status": "done"
+    },
+    {
+      "id": 1126,
+      "bank": "09",
+      "start": "0x0273B8",
+      "end": "0x0273C8",
+      "byte_length": 17,
+      "en": "So, do ya?",
+      "status": "done"
+    },
+    {
+      "id": 1127,
+      "bank": "09",
+      "start": "0x0273D0",
+      "end": "0x0273E6",
+      "byte_length": 23,
+      "en": "Well, let's see.........",
+      "status": "done"
+    },
+    {
+      "id": 1128,
+      "bank": "09",
+      "start": "0x0273EB",
+      "end": "0x0273F3",
+      "byte_length": 9,
+      "en": "It's a secret.",
+      "status": "done"
+    },
+    {
+      "id": 1129,
+      "bank": "09",
+      "start": "0x0273F9",
+      "end": "0x027407",
+      "byte_length": 15,
+      "en": "What's that supposed to[BR]mean!",
+      "status": "done"
+    },
+    {
+      "id": 1130,
+      "bank": "09",
+      "start": "0x027416",
+      "end": "0x027432",
+      "byte_length": 29,
+      "en": "Did somethin' good happen?",
+      "status": "done"
+    },
+    {
+      "id": 1131,
+      "bank": "09",
+      "start": "0x027436",
+      "end": "0x02745D",
+      "byte_length": 40,
+      "en": "Yeah. I ran into Yukito-san a[BR]little while ago.",
+      "status": "done"
+    },
+    {
+      "id": 1132,
+      "bank": "09",
+      "start": "0x027461",
+      "end": "0x027465",
+      "byte_length": 5,
+      "en": "And?",
+      "status": "done"
+    },
+    {
+      "id": 1133,
+      "bank": "09",
+      "start": "0x027469",
+      "end": "0x02746D",
+      "byte_length": 5,
+      "en": "And?",
+      "status": "done"
+    },
+    {
+      "id": 1134,
+      "bank": "09",
+      "start": "0x027471",
+      "end": "0x02747D",
+      "byte_length": 13,
+      "en": "That's it?",
+      "status": "done"
+    },
+    {
+      "id": 1135,
+      "bank": "09",
+      "start": "0x027481",
+      "end": "0x027487",
+      "byte_length": 7,
+      "en": "Yeah!",
+      "status": "done"
+    },
+    {
+      "id": 1136,
+      "bank": "09",
+      "start": "0x02748E",
+      "end": "0x0274A7",
+      "byte_length": 26,
+      "en": "Ahh~.[BR]Yu-ki-to-san.",
+      "status": "done"
+    },
+    {
+      "id": 1137,
+      "bank": "09",
+      "start": "0x0274AD",
+      "end": "0x0274BF",
+      "byte_length": 19,
+      "en": "Hoo, good grief.",
+      "status": "done"
+    },
+    {
+      "id": 1138,
+      "bank": "09",
+      "start": "0x0274CE",
+      "end": "0x0274E9",
+      "byte_length": 28,
+      "en": "Sakura.[BR]What're ya doin'?",
+      "status": "done"
+    },
+    {
+      "id": 1139,
+      "bank": "09",
+      "start": "0x0274ED",
+      "end": "0x027500",
+      "byte_length": 20,
+      "en": "Hmm?[BR]Homework.",
+      "status": "done"
+    },
+    {
+      "id": 1140,
+      "bank": "09",
+      "start": "0x027506",
+      "end": "0x027526",
+      "byte_length": 33,
+      "en": "Elementary schoolers have it[BR]tough too, huh.",
+      "status": "done"
+    }
+  ]
+}

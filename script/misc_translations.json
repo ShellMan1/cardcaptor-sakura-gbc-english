@@ -1,0 +1,623 @@
+{
+  "description": "In-place Bank 03 text. Clow Card names: 27 fixed 16-byte slots 0xCE19-0xCFC8, Shift-JIS fullwidth letters (82 60 = 'A'), centered with fullwidth spaces (81 40). Episode titles: fragments separated by 00 00 from 0xD3F6; English must be Shift-JIS fullwidth and fit byte_length (padded with 81 40).",
+  "clow_cards": [
+    {
+      "index": 0,
+      "slot_start": "0x00CE19",
+      "slot_end": "0x00CE28",
+      "en": "WINDY",
+      "encoded_hex": "81 40 82 76 82 68 82 6D 82 63 82 78 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 1,
+      "slot_start": "0x00CE29",
+      "slot_end": "0x00CE38",
+      "en": "FLY",
+      "encoded_hex": "81 40 81 40 82 65 82 6B 82 78 81 40 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 2,
+      "slot_start": "0x00CE39",
+      "slot_end": "0x00CE48",
+      "en": "SHADOW",
+      "encoded_hex": "81 40 82 72 82 67 82 60 82 63 82 6E 82 76 81 40",
+      "status": "done"
+    },
+    {
+      "index": 3,
+      "slot_start": "0x00CE49",
+      "slot_end": "0x00CE58",
+      "en": "WATERY",
+      "encoded_hex": "81 40 82 76 82 60 82 73 82 64 82 71 82 78 81 40",
+      "status": "done"
+    },
+    {
+      "index": 4,
+      "slot_start": "0x00CE59",
+      "slot_end": "0x00CE68",
+      "en": "WOOD",
+      "encoded_hex": "81 40 81 40 82 76 82 6E 82 6E 82 63 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 5,
+      "slot_start": "0x00CE69",
+      "slot_end": "0x00CE78",
+      "en": "RAIN",
+      "encoded_hex": "81 40 81 40 82 71 82 60 82 68 82 6D 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 6,
+      "slot_start": "0x00CE79",
+      "slot_end": "0x00CE88",
+      "en": "JUMP",
+      "encoded_hex": "81 40 81 40 82 69 82 74 82 6C 82 6F 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 7,
+      "slot_start": "0x00CE89",
+      "slot_end": "0x00CE98",
+      "en": "ILLUSION",
+      "encoded_hex": "82 68 82 6B 82 6B 82 74 82 72 82 68 82 6E 82 6D",
+      "status": "done"
+    },
+    {
+      "index": 8,
+      "slot_start": "0x00CE99",
+      "slot_end": "0x00CEA8",
+      "en": "SILENT",
+      "encoded_hex": "81 40 82 72 82 68 82 6B 82 64 82 6D 82 73 81 40",
+      "status": "done"
+    },
+    {
+      "index": 9,
+      "slot_start": "0x00CEA9",
+      "slot_end": "0x00CEB8",
+      "en": "THUNDER",
+      "encoded_hex": "82 73 82 67 82 74 82 6D 82 63 82 64 82 71 81 40",
+      "status": "done"
+    },
+    {
+      "index": 10,
+      "slot_start": "0x00CEB9",
+      "slot_end": "0x00CEC8",
+      "en": "SWORD",
+      "encoded_hex": "81 40 82 72 82 76 82 6E 82 71 82 63 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 11,
+      "slot_start": "0x00CEC9",
+      "slot_end": "0x00CED8",
+      "en": "FLOWER",
+      "encoded_hex": "81 40 82 65 82 6B 82 6E 82 76 82 64 82 71 81 40",
+      "status": "done"
+    },
+    {
+      "index": 12,
+      "slot_start": "0x00CED9",
+      "slot_end": "0x00CEE8",
+      "en": "SHIELD",
+      "encoded_hex": "81 40 82 72 82 67 82 68 82 64 82 6B 82 63 81 40",
+      "status": "done"
+    },
+    {
+      "index": 13,
+      "slot_start": "0x00CEE9",
+      "slot_end": "0x00CEF8",
+      "en": "POWER",
+      "encoded_hex": "81 40 82 6F 82 6E 82 76 82 64 82 71 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 14,
+      "slot_start": "0x00CEF9",
+      "slot_end": "0x00CF08",
+      "en": "MIST",
+      "encoded_hex": "81 40 81 40 82 6C 82 68 82 72 82 73 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 15,
+      "slot_start": "0x00CF09",
+      "slot_end": "0x00CF18",
+      "en": "FLOAT",
+      "encoded_hex": "81 40 82 65 82 6B 82 6E 82 60 82 73 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 16,
+      "slot_start": "0x00CF19",
+      "slot_end": "0x00CF28",
+      "en": "ERASE",
+      "encoded_hex": "81 40 82 64 82 71 82 60 82 72 82 64 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 17,
+      "slot_start": "0x00CF29",
+      "slot_end": "0x00CF38",
+      "en": "GLOW",
+      "encoded_hex": "81 40 81 40 82 66 82 6B 82 6E 82 76 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 18,
+      "slot_start": "0x00CF39",
+      "slot_end": "0x00CF48",
+      "en": "MOVE",
+      "encoded_hex": "81 40 81 40 82 6C 82 6E 82 75 82 64 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 19,
+      "slot_start": "0x00CF49",
+      "slot_end": "0x00CF58",
+      "en": "FIGHT",
+      "encoded_hex": "81 40 82 65 82 68 82 66 82 67 82 73 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 20,
+      "slot_start": "0x00CF59",
+      "slot_end": "0x00CF68",
+      "en": "LOOP",
+      "encoded_hex": "81 40 81 40 82 6B 82 6E 82 6E 82 6F 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 21,
+      "slot_start": "0x00CF69",
+      "slot_end": "0x00CF78",
+      "en": "SLEEP",
+      "encoded_hex": "81 40 82 72 82 6B 82 64 82 64 82 6F 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 22,
+      "slot_start": "0x00CF79",
+      "slot_end": "0x00CF88",
+      "en": "SONG",
+      "encoded_hex": "81 40 81 40 82 72 82 6E 82 6D 82 66 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 23,
+      "slot_start": "0x00CF89",
+      "slot_end": "0x00CF98",
+      "en": "LITTLE",
+      "encoded_hex": "81 40 82 6B 82 68 82 73 82 73 82 6B 82 64 81 40",
+      "status": "done"
+    },
+    {
+      "index": 24,
+      "slot_start": "0x00CF99",
+      "slot_end": "0x00CFA8",
+      "en": "MIRROR",
+      "encoded_hex": "81 40 82 6C 82 68 82 71 82 71 82 6E 82 71 81 40",
+      "status": "done"
+    },
+    {
+      "index": 25,
+      "slot_start": "0x00CFA9",
+      "slot_end": "0x00CFB8",
+      "en": "TIME",
+      "encoded_hex": "81 40 81 40 82 73 82 68 82 6C 82 64 81 40 81 40",
+      "status": "done"
+    },
+    {
+      "index": 26,
+      "slot_start": "0x00CFB9",
+      "slot_end": "0x00CFC8",
+      "en": "ILLUSION",
+      "encoded_hex": "82 68 82 6B 82 6B 82 74 82 72 82 68 82 6E 82 6D",
+      "status": "done"
+    }
+  ],
+  "episode_titles": [
+    {
+      "index": 0,
+      "start": "0x00D3F6",
+      "end": "0x00D3FD",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 1,
+      "start": "0x00D402",
+      "end": "0x00D417",
+      "byte_length": 22,
+      "en": "Mystic Book",
+      "status": "done"
+    },
+    {
+      "index": 2,
+      "start": "0x00D41A",
+      "end": "0x00D421",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 3,
+      "start": "0x00D426",
+      "end": "0x00D439",
+      "byte_length": 20,
+      "en": "New Friend",
+      "status": "done"
+    },
+    {
+      "index": 4,
+      "start": "0x00D43C",
+      "end": "0x00D443",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 5,
+      "start": "0x00D448",
+      "end": "0x00D45B",
+      "byte_length": 20,
+      "en": "First Date",
+      "status": "done"
+    },
+    {
+      "index": 6,
+      "start": "0x00D45E",
+      "end": "0x00D465",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 7,
+      "start": "0x00D46A",
+      "end": "0x00D47D",
+      "byte_length": 20,
+      "en": "Tired Day",
+      "status": "done"
+    },
+    {
+      "index": 8,
+      "start": "0x00D480",
+      "end": "0x00D48F",
+      "byte_length": 16,
+      "en": "SakPanda",
+      "status": "done"
+    },
+    {
+      "index": 9,
+      "start": "0x00D494",
+      "end": "0x00D4A3",
+      "byte_length": 16,
+      "en": "CuteShop",
+      "status": "done"
+    },
+    {
+      "index": 10,
+      "start": "0x00D4A6",
+      "end": "0x00D4AD",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 11,
+      "start": "0x00D4B2",
+      "end": "0x00D4C7",
+      "byte_length": 22,
+      "en": "Mom Memory",
+      "status": "done"
+    },
+    {
+      "index": 12,
+      "start": "0x00D4CA",
+      "end": "0x00D4DB",
+      "byte_length": 18,
+      "en": "The Thief",
+      "status": "done"
+    },
+    {
+      "index": 13,
+      "start": "0x00D4E0",
+      "end": "0x00D4ED",
+      "byte_length": 14,
+      "en": "1st Try",
+      "status": "done"
+    },
+    {
+      "index": 14,
+      "start": "0x00D4F0",
+      "end": "0x00D4F7",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 15,
+      "start": "0x00D4FC",
+      "end": "0x00D50F",
+      "byte_length": 20,
+      "en": "Rival Here",
+      "status": "done"
+    },
+    {
+      "index": 16,
+      "start": "0x00D512",
+      "end": "0x00D519",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 17,
+      "start": "0x00D51E",
+      "end": "0x00D52F",
+      "byte_length": 18,
+      "en": "Brooch",
+      "status": "done"
+    },
+    {
+      "index": 18,
+      "start": "0x00D532",
+      "end": "0x00D539",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 19,
+      "start": "0x00D53E",
+      "end": "0x00D551",
+      "byte_length": 20,
+      "en": "Sports Day",
+      "status": "done"
+    },
+    {
+      "index": 20,
+      "start": "0x00D554",
+      "end": "0x00D565",
+      "byte_length": 18,
+      "en": "Tomoyo",
+      "status": "done"
+    },
+    {
+      "index": 21,
+      "start": "0x00D56A",
+      "end": "0x00D579",
+      "byte_length": 16,
+      "en": "Big Home",
+      "status": "done"
+    },
+    {
+      "index": 22,
+      "start": "0x00D57C",
+      "end": "0x00D583",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 23,
+      "start": "0x00D588",
+      "end": "0x00D59B",
+      "byte_length": 20,
+      "en": "No End Day",
+      "status": "done"
+    },
+    {
+      "index": 24,
+      "start": "0x00D59E",
+      "end": "0x00D5A5",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 25,
+      "start": "0x00D5AA",
+      "end": "0x00D5BD",
+      "byte_length": 20,
+      "en": "Elephant",
+      "status": "done"
+    },
+    {
+      "index": 26,
+      "start": "0x00D5C0",
+      "end": "0x00D5D1",
+      "byte_length": 18,
+      "en": "and Touya",
+      "status": "done"
+    },
+    {
+      "index": 27,
+      "start": "0x00D5D6",
+      "end": "0x00D5DF",
+      "byte_length": 10,
+      "en": "Cindy",
+      "status": "done"
+    },
+    {
+      "index": 28,
+      "start": "0x00D5E2",
+      "end": "0x00D5F1",
+      "byte_length": 16,
+      "en": "and Kero",
+      "status": "done"
+    },
+    {
+      "index": 29,
+      "start": "0x00D5F6",
+      "end": "0x00D5FF",
+      "byte_length": 10,
+      "en": "Fight",
+      "status": "done"
+    },
+    {
+      "index": 30,
+      "start": "0x00D602",
+      "end": "0x00D609",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 31,
+      "start": "0x00D60E",
+      "end": "0x00D61B",
+      "byte_length": 14,
+      "en": "Rainbow",
+      "status": "done"
+    },
+    {
+      "index": 32,
+      "start": "0x00D61E",
+      "end": "0x00D625",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 33,
+      "start": "0x00D62A",
+      "end": "0x00D63D",
+      "byte_length": 20,
+      "en": "Scary Test",
+      "status": "done"
+    },
+    {
+      "index": 34,
+      "start": "0x00D640",
+      "end": "0x00D651",
+      "byte_length": 18,
+      "en": "Yukito",
+      "status": "done"
+    },
+    {
+      "index": 35,
+      "start": "0x00D656",
+      "end": "0x00D65F",
+      "byte_length": 10,
+      "en": "Fest",
+      "status": "done"
+    },
+    {
+      "index": 36,
+      "start": "0x00D662",
+      "end": "0x00D677",
+      "byte_length": 22,
+      "en": "Summer Days",
+      "status": "done"
+    },
+    {
+      "index": 37,
+      "start": "0x00D67C",
+      "end": "0x00D685",
+      "byte_length": 10,
+      "en": "Tasks",
+      "status": "done"
+    },
+    {
+      "index": 38,
+      "start": "0x00D688",
+      "end": "0x00D68F",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 39,
+      "start": "0x00D694",
+      "end": "0x00D6A9",
+      "byte_length": 22,
+      "en": "New Student",
+      "status": "done"
+    },
+    {
+      "index": 40,
+      "start": "0x00D6AC",
+      "end": "0x00D6BD",
+      "byte_length": 18,
+      "en": "Saku Long",
+      "status": "done"
+    },
+    {
+      "index": 41,
+      "start": "0x00D6C2",
+      "end": "0x00D6D1",
+      "byte_length": 16,
+      "en": "Marathon",
+      "status": "done"
+    },
+    {
+      "index": 42,
+      "start": "0x00D6D4",
+      "end": "0x00D6DB",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 43,
+      "start": "0x00D6E0",
+      "end": "0x00D6F3",
+      "byte_length": 20,
+      "en": "Kind Dad",
+      "status": "done"
+    },
+    {
+      "index": 44,
+      "start": "0x00D6F6",
+      "end": "0x00D707",
+      "byte_length": 18,
+      "en": "Tomoyo",
+      "status": "done"
+    },
+    {
+      "index": 45,
+      "start": "0x00D70C",
+      "end": "0x00D719",
+      "byte_length": 14,
+      "en": "A Song",
+      "status": "done"
+    },
+    {
+      "index": 46,
+      "start": "0x00D71C",
+      "end": "0x00D723",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 47,
+      "start": "0x00D728",
+      "end": "0x00D73D",
+      "byte_length": 22,
+      "en": "Adventure",
+      "status": "done"
+    },
+    {
+      "index": 48,
+      "start": "0x00D740",
+      "end": "0x00D747",
+      "byte_length": 8,
+      "en": "Saku",
+      "status": "done"
+    },
+    {
+      "index": 49,
+      "start": "0x00D74C",
+      "end": "0x00D75F",
+      "byte_length": 20,
+      "en": "Other Saku",
+      "status": "done"
+    }
+  ]
+}
